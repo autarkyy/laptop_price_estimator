@@ -1,0 +1,878 @@
+model_name,brand,ram_gb,ssd_gb,hdd_gb,screen_inches,res_width,res_height,ppi,touchscreen,cpu_brand,cpu_family,gpu_brand,dedicated_gpu,os,price
+HP Victus 15-fb0157AX Gaming Laptop (AMD Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,AMD,Ryzen 5,AMD,1,Windows,736550.0
+Tecno Megabook T1 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Tecno,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,350599.0
+Lenovo V15 G4 82YU00W7IN Laptop (AMD Ryzen 3 7320U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,394428.0
+Samsung Galaxy Book2 Pro 13 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,13.3,1080.0,1920.0,165.6,0,Intel,Core I5,Intel,0,Windows,1022861.0
+Xiaomi Redmi G Pro 2024 Gaming Laptop (14th Gen Core i9/ 16GB/ 1TB SSD/ Win11 Home/ RTX 4060),Xiaomi,16.0,1000.0,0.0,16.1,2560.0,1600.0,187.5,0,Intel,Core I9,Nvidia,1,Windows,1505136.0
+HP 15s-fq5007TU Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,525972.0
+Apple MacBook Air 2020 MGND3HN Laptop (Apple M1/ 8GB/ 256GB SSD/ MacOS),Apple,8.0,256.0,0.0,13.3,2560.0,1600.0,227.0,0,Apple,Apple M1,Apple,0,macOS,1169005.0
+Samsung Galaxy Book2 NP550XED-KA1IN 15 Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Samsung,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,628272.0
+HP 15s-fq5330TU Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,803645.0
+HP Victus 15-fb1017AX Gaming Laptop (AMD Ryzen 5 7535HS/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,825567.0
+Wings Nuvobook V1 Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Wings,8.0,512.0,0.0,15.6,1080.0,1920.0,141.2,0,Intel,Core I5,Intel,0,Windows,365214.0
+Zebronics Pro Series Z ZEB-NBC 4S Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Zebronics,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,482129.0
+Asus Vivobook 15 X1502ZA-EJ544WS Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,774416.0
+HP Victus 16-s0094AX Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),HP,16.0,1000.0,0.0,16.1,1920.0,1080.0,136.8,0,AMD,Ryzen 7,Nvidia,1,Windows,1198234.0
+Apple MacBook Air 2024 Laptop (Apple M3/ 8GB/ 256GB SSD/ MacOS),Apple,8.0,256.0,0.0,13.6,2560.0,1664.0,224.5,0,Apple,Apple M3,Apple,0,macOS,1679193.0
+Dell Inspiron 3520 D560896WIN9B Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,493820.0
+Lenovo V15 82KDA01BIH Laptop (AMD Ryzen 3 5300U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,390920.0
+Apple MacBook Air 2022 Laptop (Apple M2/ 8GB/ 256GB SSD/ MacOS),Apple,8.0,256.0,0.0,13.6,2560.0,1664.0,224.5,0,Apple,Apple M2,Other,0,macOS,1459977.0
+Samsung Galaxy Book 4 NP750XGK-KS2IN Laptop (Intel Core 5 Processor 120U/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core 5,Intel,0,Windows,1110547.0
+HP 14s-dq5138tu Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,569815.0
+Asus TUF F15 FX506HF-HN024W Gaming Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,730573.0
+Lenovo IdeaPad Gaming 3 82K2025XIN Laptop (AMD Ryzen 5 5600H/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,803645.0
+Lenovo Thinkpad E14 20YES00K00 Laptop (AMD Ryzen 7 5800U/ 16GB/ 512GB SSD/ Win10),Lenovo,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 7,AMD,0,Windows,1169136.0
+HP Envy x360 15-fe0014TX Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 4GB Graphics),HP,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core I7,Nvidia,1,Windows,1936260.0
+Lenovo ThinkPad E14 21JKS13K00 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1417449.0
+Lenovo V14 82TSA0CWIH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Pro),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,810952.0
+Lenovo V14 82TS005DIH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,No OS,635580.0
+Asus Vivobook 15 2024 X1504VAP-NJ322WS Laptop (Intel Core 3 Processor 100U/ 8GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core 3,Intel,0,Windows,730573.0
+Lenovo V14 G3 82TSA0EMIH Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Pro),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,657501.0
+HP Envy x360 14-fc0100TU Laptop (Intel Core Ultra 7 155U/ 32GB/ 1TB SSD/ Win11),HP,32.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core Ultra 7,Intel,0,Windows,1958313.0
+HP 15s-fq5329TU Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,701344.0
+HP Omen 14-fb0089TX Gaming Laptop (Intel Core Ultra 7 155H/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),HP,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core Ultra 7,Nvidia,1,Windows,2572117.0
+HP Envy x360 14-fc0105TU Laptop (Intel Core Ultra 5 125U/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core Ultra 5,Intel,0,Windows,1417581.0
+HP Victus 15-fa1099TX Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),HP,16.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I5,Nvidia,1,Windows,905946.0
+Asus Vivobook Go 14 2023 E1404FA-NK331W Laptop (Ryzen 3 7320U / 8GB/ 1TB SSD/ Win11 Home),Asus,8.0,1000.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 3,AMD,0,Windows,511357.0
+Samsung Galaxy Book 4 NP750XGK-KS3IN Laptop (Intel Core 7 Processor 150U/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core 7,Intel,0,Windows,1256691.0
+Dell 15 G15-5530 Gaming Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),Dell,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1169005.0
+Asus ROG Flow X13 GV301RC-LJ132WS Gaming Laptop (AMD Ryzen 9 6900HS/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Asus,16.0,512.0,0.0,13.4,1920.0,1200.0,169.0,1,AMD,Ryzen 9,Nvidia,1,Windows,1242077.0
+Samsung Galaxy Book 4 Pro 360 Laptop (Intel Core Ultra 7/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,16.0,2880.0,1800.0,212.3,1,Intel,Core Ultra 7,Intel,0,Windows,2922731.0
+Lenovo ThinkBook 15 G5 21JF002JIN Laptop (AMD Ryzen 3 7330U/ 8 GB/ 512 GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,491043.0
+Zebronics Pro Series Z ZEB-NBC 3S 2023 Laptop (12th Gen Core i3 / 8GB/ 512GB SSD/ Win11 Home),Zebronics,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,409057.0
+Asus TUF Gaming F15 FX506HE-HN385WS Gaming Laptop (11th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 4GB Graph),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1167675.0
+Acer Nitro V ANV15-51 2023 Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1139776.0
+Lenovo LOQ 15IRH8 82XV00F4IN 2023 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,876717.0
+Asus Vivobook 16X 2023 K3605ZU-MB741WS Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Nvidia,1,Windows,1271306.0
+HP 255 G9 840T7PA Laptop (AMD Athlon Silver-3050U/ 4GB/ 256GB SSD/ DOS),HP,4.0,256.0,0.0,15.6,1366.0,768.0,100.5,0,AMD,Athlon,AMD,0,No OS,291981.0
+Asus TUF Gaming F15 2023 FX507ZV-LP094W Gaming Laptop (12th Gen Core i7/ 16GB/512GB SSD/ Win11 Home/ 8GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1461293.0
+HP Omen 16-n0123AX Gaming Laptop (AMD Ryzen 7 6800H/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),HP,16.0,1000.0,0.0,16.1,2560.0,1440.0,182.4,0,AMD,Ryzen 7,Nvidia,1,Windows,1651280.0
+Dell Inspiron 5420 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,1022992.0
+Asus TUF Gaming F15 FX506HC-HN362WS Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,876717.0
+Samsung Galaxy Book2 Pro 360 13 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,13.3,1080.0,1920.0,165.6,1,Intel,Core I5,Intel,0,Windows,1066704.0
+Samsung Galaxy Book 4 NP750XGK-KS1IN Laptop (Intel Core 5 Processor 120U/ 8GB/ 512GB SSD/ Win11),Samsung,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core 5,Intel,0,Windows,1037475.0
+Asus Vivobook 15 2024 X1504VAP-NJ542WS Laptop (Intel Core 5 Processor 120U/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core 5,Intel,0,Windows,993632.0
+HP Pavilion 15-eh3109AU Laptop (AMD Ryzen 7 7730U/ 16GB/ 1TB SSD/ Win11 Home),HP,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,1022861.0
+Lenovo IdeaPad Slim 5 16IMH9 83DC0042IN Laptop (Intel Core Ultra 5/ 16 GB RAM/ 1TB SSD/ Win 11),Lenovo,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core Ultra 5,Intel,0,Windows,1110547.0
+HP Envy x360 14-fa0052AU Laptop (AMD Ryzen 7 8840HS/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,AMD,Ryzen 7,AMD,0,Windows,1417449.0
+Asus ROG Strix SCAR 16 2024 G634JYR-RA001WS Gaming Laptop (14th Gen Core i9/ 32GB/ 2TB SSD/ Win11 Home/ 16GB Graph),Asus,32.0,2000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,4822601.0
+Lenovo ThinkBook 15 G5 20VG0008UK Laptop (AMD Ryzen 7 7730U/ 16GB/ 512 GB SSD/ Win11),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,730573.0
+HP Spectre x360 14-ef2035TU Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/ Win11 Home),HP,32.0,1000.0,0.0,13.5,3000.0,2000.0,267.1,1,Intel,Core I7,Intel,0,Windows,2148169.0
+HP Omen 14-fb0007TX Gaming Laptop (Intel Core Ultra 7 155H/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),HP,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core Ultra 7,Nvidia,1,Windows,2557503.0
+Lenovo IdeaPad Slim 3 83EQ0044IN Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,809491.0
+Honor MagicBook X16 2024 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Honor,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Intel,0,Windows,686730.0
+HP Omen 16-xf0081AX Gaming Laptop (AMD Ryzen 7 7840HS/ 32GB/ 1TB SSD/ Win11/ 8GB Graph),HP,32.0,1000.0,0.0,16.0,1440.0,2560.0,183.6,0,AMD,Ryzen 7,Nvidia,1,Windows,1987542.0
+Acer Aspire Lite 15 AL15-52 Laptop (12th Gen Core i3/ 16GB/ 512GB SSD/ Win11),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,509750.0
+HP Omen 16-wf1025TX Gaming Laptop (14th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),HP,16.0,1000.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I7,Nvidia,1,Windows,2031254.0
+MSI Titan 18 HX Gaming Laptop (14th Gen Core i9/ 32GB/ 2TB SSD/ Win11 Home/ RTX 4090),MSI,32.0,2000.0,0.0,18.0,3840.0,2400.0,251.6,0,Intel,Core I9,Nvidia,1,Windows,8768486.0
+Lenovo IdeaPad Slim 3 83ER008GIN Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,781724.0
+Samsung Galaxy Book 4 Ultra Laptop (Intel Core Ultra 7 155H/ 32 GB RAM/ 1 TB SSD/ 6 GB Graphics),Samsung,32.0,1000.0,0.0,16.0,2880.0,1800.0,212.3,1,Intel,Core Ultra 7,Nvidia,1,Other,4384301.0
+HP Victus 15-fa1145TX Gaming Laptop (12th Gen Core i5/ 16GB/ 1TB SSD/ Win11 Home/ 4GB Graph),HP,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,960019.0
+Colorful Evol P15 Gaming Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 8GB Graph),Colorful,16.0,512.0,0.0,15.6,2560.0,1440.0,188.3,0,Intel,Core I7,Nvidia,1,Windows,1315280.0
+Apple MacBook Pro 16 2023 Laptop (Apple M3 Max/ 48GB/ 1TB SSD/ macOS),Apple,48.0,1000.0,0.0,16.2,3456.0,2234.0,254.0,0,Apple,Apple M3 Max,Other,0,macOS,5844293.0
+Dell Inspiron 3530 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,1022861.0
+Asus Vivobook 15 X1502ZA-EJ385WS Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,584429.0
+HP Pavilion 15-eg3032TU Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,1237839.0
+Dell G15-5530 15 2023 Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),Dell,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1461293.0
+HP 15s-fq5185TU Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,531218.0
+Zebronics Pro Series Y ZEB-NBC 2S Laptop (11th Gen Core i5 / 16GB/ 512GB SSD/ Win11 Home),Zebronics,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,409057.0
+Zebronics ZEB-NBC 5S 2023 Laptop (12th Gen Core i7 / 16GB/ 1TB SSD/ Win11 Home),Zebronics,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,642887.0
+Lenovo ThinkBook 15 G5 21JFA00BIN Laptop (AMD Ryzen 7 7730U/ 8 GB/ 512 GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,657501.0
+Lenovo IdeaPad Slim 3 82RK00VWIN Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,511357.0
+HP Victus 16-s0095AX Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),HP,16.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,AMD,Ryzen 7,Nvidia,1,Windows,1169005.0
+Acer Aspire 7 A715-76G UN.QMYSI.002 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,789031.0
+Asus TUF Gaming F15 FX506HE-HN382W Gaming Laptop (11th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1022861.0
+Asus TUF Gaming F15 FX506HF-HN075W Gaming Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,715959.0
+MSI Thin GF63 11UC-1490IN Gaming Laptop (11th Gen Core i5/ 16GB/ 1TB 256GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,774416.0
+Lenovo LOQ 15APH8 82XT004HIN 2023 Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1169005.0
+Asus Vivobook Go 15 E510MA-EJ001W Laptop (Celeron N4020/ 4GB/ 256GB SSD/ Win11 Home),Asus,4.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Celeron,Intel,0,Windows,292142.0
+HP Omen 16-wd0880TX Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),HP,16.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I5,Nvidia,1,Windows,1315149.0
+Infinix INBook Y1 Plus Neo 2023 XL30 Laptop (Intel Celeron N5100/ 4GB/ 128GB SSD/ Win 11 Home),Infinix,4.0,128.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Celeron,Intel,0,Windows,277527.0
+Asus Vivobook 15 X1502ZA-EJ741WS Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,876717.0
+Lenovo Ideapad Gaming 3 82SB00NXIN Laptop (AMD Ryzen 5 7535HS/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,781724.0
+Dell Inspiron 3525 Laptop (AMD Ryzen 5 5500U/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,539125.0
+Infinix Zerobook 2023 Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win 11 Home),Infinix,32.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I9,Intel,0,Windows,1095933.0
+Acer Aspire 7 A715-76G NH.QMFSI.004 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,847488.0
+Asus TUF Gaming A15 FA577NU-LP082W Gaming Laptop (AMD Ryzen 7 7735HS/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1315149.0
+Asus TUF Gaming F15 FX506HF-HN025W Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,774416.0
+Acer Predator Helios Neo 16 PHN16-71 Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),Acer,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Nvidia,1,Windows,1644119.0
+HP Victus 15-fa0998TX Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1008247.0
+HP 255 G8 689T4PA Laptop (Ryzen 3 3250U/ 8GB/512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,373836.0
+MSI Modern 14 C7M-062IN Laptop (Ryzen 5 7530U/ 16GB/ 512GB SSD/ Win11),MSI,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 5,AMD,0,Windows,555201.0
+MSI Sword 15 A12VF-401IN Gaming Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1388221.0
+Samsung Galaxy Book2 NP550XED-KA2IN Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,774416.0
+Dell Vostro 3520 Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,679423.0
+Dell Latitude 3430 Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Pro),Dell,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,Intel,Core I5,Intel,0,Windows,1578354.0
+Asus ROG Flow X13 GV301RC-LJ073WS Gaming Laptop (AMD Ryzen 9 6900HS/ 16GB/ 1TB SSD/ Win11 Home/ 4GB Graph),Asus,16.0,1000.0,0.0,13.4,1920.0,1200.0,169.0,1,AMD,Ryzen 9,Nvidia,1,Windows,1315149.0
+Asus Vivobook 16X 2022 M1603QA-MB502WS Laptop (Ryzen 5-5600H/ 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,AMD,Ryzen 5,AMD,0,Windows,685269.0
+Asus Vivobook 16X 2022 M1603QA-MB711WS Laptop (Ryzen 7-5800H/ 16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,AMD,Ryzen 7,AMD,0,Windows,806714.0
+HP Victus 16-e0352AX Gaming Laptop (Ryzen 5-5600H/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,AMD,Ryzen 5,Nvidia,1,Windows,657501.0
+Asus Vivobook 15 Touch X515EA-EZ311WS Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core I3,Intel,0,Windows,467514.0
+iBall Excelance CompBook Laptop (AQC/ 2GB/ 32GB/Win10),Iball,2.0,0.0,32.0,11.6,1366.0,768.0,135.1,0,Intel,Atom,Intel,0,Windows,116915.0
+Samsung Galaxy Book 4 Edge Laptop (Snapdragon X Elite/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,1000.0,0.0,16.0,2880.0,1800.0,212.3,1,Other,Other,Intel,0,Windows,2381999.0
+HP Victus 15-fa1216TX Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ RTX 3050),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1088626.0
+HP Victus 15-fa1128TX Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,964403.0
+Lenovo Legion Pro 7i 2024 Gaming Laptop (14th Gen Core i9/ 32GB/ 1TB SSD/ Win11 Home/ 12GB Graph),Lenovo,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,4351551.0
+Asus Zenbook S13 OLED 2024 UX5304MA-NQ762WS Laptop ( Intel Core Ultra 7 155U/ 32GB/ 1TB SSD/ Win11),Asus,32.0,1000.0,0.0,13.3,2880.0,1800.0,255.4,0,Intel,Core Ultra 7,Intel,0,Windows,2045868.0
+Lenovo ThinkPad P14s 21HF001EIG Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Pro),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Nvidia,1,Windows,1607436.0
+Lenovo ThinkPad P14s 21HF001FIG Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Pro/ 4GB Graphics),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Nvidia,1,Windows,1899724.0
+Asus Zenbook S13 OLED 2024 UX5304MA-NQ752WS Laptop ( Intel Core Ultra 7 155U/ 16GB/ 1TB SSD/ Win11),Asus,16.0,1000.0,0.0,13.3,2880.0,1800.0,255.4,0,Intel,Core Ultra 7,Intel,0,Windows,1899724.0
+HP Envy x360 14-fc0106TU Laptop (Intel Core Ultra 7 155U/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core Ultra 7,Intel,0,Windows,1592954.0
+MSI Katana A17 AI B8VF-845IN Gaming Laptop (AMD Ryzen 7 8845HS/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,16.0,1000.0,0.0,17.3,1920.0,1080.0,127.3,0,AMD,Ryzen 7,Nvidia,1,Windows,1753580.0
+Apple MacBook Air 2024 MRYN3HN/A Laptop (Apple M3/ 8GB/ 512GB SSD/ MacOS),Apple,8.0,512.0,0.0,15.3,2880.0,1864.0,224.2,0,Apple,Apple M3,Other,0,macOS,2263769.0
+Apple MacBook Air 15 2024 MRYR3HN/A Laptop (Apple M3/ 8GB/ 256GB SSD/ MacOS),Apple,8.0,256.0,0.0,15.3,2880.0,1864.0,224.2,0,Apple,Apple M3,Other,0,macOS,1951795.0
+Apple MacBook Air 2024 MRXW3HN/A Laptop (Apple M3/ 8GB/ 512GB SSD/ MacOS),Apple,8.0,512.0,0.0,13.6,2560.0,1664.0,224.5,0,Apple,Apple M3,Apple,0,macOS,1971481.0
+Apple MacBook Air 15 2024 Laptop (Apple M3/ 16GB/ 512GB SSD/ MacOS),Apple,16.0,512.0,0.0,15.3,2880.0,1864.0,224.2,0,Apple,Apple M3,Other,0,macOS,2556056.0
+MSI Vector 16 HX A14VGG-279IN Gaming Laptop (14th Gen Core i7/ 32GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,2893502.0
+Xiaomi Redmi Book Pro 16 2024 Laptop (Intel Core Ultra 5/ 32GB/ 1TB SSD/ Win 11),Xiaomi,32.0,1000.0,0.0,16.0,3072.0,1920.0,226.4,0,Intel,Core Ultra 5,Intel,0,Windows,1022861.0
+Xiaomi Redmi Book Pro 14 2024 Laptop (Intel Core Ultra 5/ 16GB/ 512GB SSD/ Win 11),Xiaomi,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core Ultra 5,Intel,0,Windows,876717.0
+Lenovo Legion Y9000K 2024 Gaming Laptop (14th Gen Core i9/ 64GB/ 2TB SSD/ Win11/ 16GB Graph),Lenovo,64.0,2000.0,0.0,16.0,3200.0,2000.0,235.8,0,Intel,Core I9,Nvidia,1,Windows,5114889.0
+Samsung Galaxy Book 4 360 NP750QGK-KG3IN Laptop (Intel Core 7 Processor 150U/ 16GB/ 1TB SSD/ Win11),Samsung,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core 7,Intel,0,Windows,2031254.0
+Samsung Galaxy Book 4 Pro 360 NP960QGK-KG1IN Laptop (Intel Core Ultra 7/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,16.0,2880.0,1800.0,212.3,1,Intel,Core Ultra 7,Intel,0,Windows,2396613.0
+Samsung Galaxy Book 4 360 NP750QGK-KG2IN Laptop (Intel Core 7 Processor 150U/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core 7,Intel,0,Windows,1797423.0
+Samsung Galaxy Book 4 360 NP750QGK-KG1IN Laptop (Intel Core 5 Processor 120U/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core 5,Intel,0,Windows,1680508.0
+Samsung Galaxy Book 4 Pro 360 NP960QGK-KG2IN Laptop (Intel Core Ultra 7/ 16GB/ 1TB SSD/ Win11),Samsung,16.0,1000.0,0.0,16.0,2880.0,1800.0,212.3,1,Intel,Core Ultra 7,Intel,0,Windows,2630443.0
+Acer Aspire Lite AL15-51 Laptop (11th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,723398.0
+Samsung Galaxy Book 4 Pro 14 NP940XGK-KG3IN Laptop (Intel Core Ultra 7/ 32GB/ 1TB SSD/ Win11),Samsung,32.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,1,Intel,Core Ultra 7,Intel,0,Windows,2513528.0
+Samsung Galaxy Book 4 Pro 14 NP940XGK-KS1IN Laptop (Intel Core Ultra 5/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,1,Intel,Core Ultra 5,Intel,0,Windows,1928953.0
+Samsung Galaxy Book 4 Pro NP960XGK-KG1IN Laptop (Intel Core Ultra 5/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,16.0,2880.0,1800.0,212.3,1,Intel,Core Ultra 5,Intel,0,Windows,2075097.0
+Samsung Galaxy Book 4 Pro NP960XGK-KG2IN Laptop (Intel Core Ultra 7/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,16.0,2880.0,1800.0,212.3,1,Intel,Core Ultra 7,Intel,0,Windows,2192012.0
+Samsung Galaxy Book 4 Pro NP960XGK-KG3IN Laptop (Intel Core Ultra 7/ 32GB/ 1TB SSD/ Win11),Samsung,32.0,1000.0,0.0,16.0,2880.0,1800.0,212.3,1,Intel,Core Ultra 7,Intel,0,Windows,2659672.0
+Lenovo IdeaPad Slim 5 83DA0049IN Laptop (Intel Core Ultra 5/ 16 GB RAM/ 1TB SSD/ Win 11),Lenovo,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core Ultra 5,Intel,0,Windows,1125162.0
+Asus VivoBook 15 X1500EA-EJ111WS Laptop (Intel Pentium Gold/ 8GB/ 256GB SSD/ Win11),Asus,8.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Pentium,Intel,0,Windows,379828.0
+Dell G15-5530 GN5530D83M6001ORB1 Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1169005.0
+HP 15-fd0221TU Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,888540.0
+HP Pavilion x360 14-ek0183TU Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),HP,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,1,Intel,Core I3,Intel,0,Windows,803645.0
+Infinix INBook Y4 Max Series Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win 11 Home),Infinix,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Intel,0,Windows,642887.0
+HP Victus 15-fa1124TX Gaming Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,854795.0
+Infinix INBook Y4 Max Series YL613 Laptop (13th Gen Core i3/ 16GB/ 512GB SSD/ Win 11 Home),Infinix,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I3,Intel,0,Windows,540586.0
+HP 245 G9 841W7PA Laptop (AMD Ryzen 3 3250U/ 8 GB RAM/ 512 GB SSD/ DOS),HP,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,AMD,Ryzen 3,AMD,0,No OS,363898.0
+HP 15s-fr5011TU Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,786239.0
+Lenovo V15 G4 82YU00W9IN Laptop (Ryzen 5 7520U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,496743.0
+Lenovo Legion Pro 5 161IRX9 Laptop (14th Gen Core i9/ 32GB/ 1TB SSD/ Win11/ 8GB Graph),Lenovo,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,2192012.0
+Lenovo IdeaPad Slim 1 82R400BGIN Laptop (AMD Ryzen 5 5500U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,518665.0
+Infinix INBook Y2 Plus Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win 11 Home),Infinix,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,496743.0
+Lenovo IdeaPad Gaming 3 82SB00Y8IN Laptop (AMD Ryzen 7 6800H/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1022861.0
+Xiaomi Redmi Book 14 2024 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win 11),Xiaomi,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I5,Intel,0,Windows,730573.0
+Xiaomi Redmi Book 16 2024 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win 11),Xiaomi,16.0,512.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I5,Intel,0,Windows,774416.0
+Samsung Galaxy Book 4 360 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,13.3,1920.0,1080.0,165.6,1,Intel,Core I7,Intel,0,Windows,1898409.0
+Apple MacBook Pro 16 2023 Laptop (Apple M3 Max/ 36GB/ 1TB SSD/ macOS),Apple,36.0,1000.0,0.0,16.2,3456.0,2234.0,254.0,0,Apple,Apple M3 Max,Other,0,macOS,4686688.0
+Apple MacBook Pro 14 2023 Laptop (Apple M3 Pro/ 18GB/ 512GB SSD/ macOS),Apple,18.0,512.0,0.0,14.2,3024.0,1964.0,253.9,0,Apple,Apple M3 Pro,Other,0,macOS,2731414.0
+Lenovo LOQ 15APH8 82XT004KIN Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11/ 8GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1443755.0
+Lenovo V15 G4 Laptop (AMD Athlon Silver 7120U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Athlon,AMD,0,Windows,362291.0
+Apple MacBook Pro 14 2023 Laptop (Apple M3/ 8GB/ 512GB SSD/ macOS),Apple,8.0,512.0,0.0,14.2,3024.0,1964.0,253.9,0,Apple,Apple M3,Other,0,macOS,2265084.0
+Acer Aspire Lite AL15-52 Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,467514.0
+Gigabyte G5 MF-G2IN313SH Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),Gigabyte,16.0,512.0,0.0,15.0,1920.0,1080.0,146.9,0,Intel,Core I7,Nvidia,1,Windows,1022861.0
+Lenovo V15 G4 Laptop (AMD Ryzen 5 7520U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,508888.0
+Acer Aspire 5 A515-58GM 15 2023 Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graphics),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,891463.0
+Lenovo Yoga Slim 6 14IAP8 82WU0095IN Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,2240.0,1400.0,188.7,0,Intel,Core I5,Intel,0,Windows,930936.0
+Zebronics Pro Series Y ZEB-NBC 1S Laptop (11th Gen Core i3 / 8GB/ 512GB SSD/ Win11 Home),Zebronics,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,350599.0
+Asus TUF Gaming F17 FX707ZC4-HX048WS Gaming Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,8.0,512.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I5,Nvidia,1,Windows,1052090.0
+MSI Bravo 15 B7ED-012IN Gaming Laptop (AMD Ryzen 5 7535HS/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,1,Windows,730573.0
+Asus Vivobook 16 2023 X1605VA-MB947WS Laptop (13th Gen Core i9/ 16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I9,Intel,0,Windows,1139776.0
+Dell Inspiron 15 3520 IN352092K4N001ORS1 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,767241.0
+Chuwi FreeBook Laptop (12th Gen Core i3/ 12GB/ 512GB SSD/ Win11),Chuwi,12.0,512.0,0.0,13.5,2256.0,1504.0,200.8,1,Intel,Core I3,Intel,0,Windows,409057.0
+Infinix INBook X3 Slim XL422 2023 Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win 11 Home),Infinix,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,438285.0
+HP Victus 15-fb0150AX Gaming Laptop (AMD Ryzen 5 5600H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,1,Windows,767241.0
+Asus TUF Gaming F15 FX577ZC-HN192W Gaming Laptop (12th Gen Core i7/ 16GB/1TB SSD/ Win11 / 4GB Graph),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1242077.0
+MSI Thin GF63 11SC-1494IN Gaming Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,613658.0
+Lenovo LOQ 15IRH8 82XV00BRIN 2023 Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 8GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1534364.0
+HP Victus 16-D0314TX Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I5,Nvidia,1,Windows,879786.0
+Asus Zenbook 14X OLED 2023 UX5401ZA-KM541WS Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I5,Intel,0,Windows,993632.0
+Acer Aspire Lite AL15 Laptop (AMD Ryzen 5 5500U/ 16GB/ 512GB SSD/ Win11),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,540586.0
+Walker NU14A1 Laptop (Celeron N4020/ 4GB/ 128GB SSD / Win11 Home),Walker,4.0,128.0,0.0,14.1,1920.0,1080.0,156.2,0,Intel,Celeron,Intel,0,Windows,189841.0
+Asus Vivobook 16X 2023 K3605ZU-MB541WS Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Nvidia,1,Windows,1125162.0
+HP Pavilion Plus 14-eh1022TU Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win 11),HP,16.0,512.0,0.0,14.0,2240.0,1400.0,188.7,0,Intel,Core I5,Intel,0,Windows,1059397.0
+Infinix Zerobook ZL513 2023 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win 11 Home),Infinix,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,730573.0
+Dell Latitude 3420 GD723YX17 Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Ubuntu),Dell,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,Intel,Core I5,Intel,0,Linux,553739.0
+Dell Inspiron 5630 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I5,Intel,0,Windows,1066704.0
+Infinix INBook X2 Slim Series Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win 11 Home),Infinix,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,379828.0
+HP Victus 15-fb0137AX Gaming Laptop (Ryzen 7 5800H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,949789.0
+HP Pavilion 15s-fq5190TU Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,918397.0
+Lenovo V14 G3 82TSA01KIH Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Dos),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,No OS,406265.0
+HP Pavilion 15-eg3081TU Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,1008247.0
+Asus Vivobook 14X OLED 2023 K3405VCB-KM542WS Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11/4 GB Graphics),Asus,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I5,Nvidia,1,Windows,1271306.0
+HP Victus 15-fb0122AX Gaming Laptop (AMD Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,774548.0
+Asus Vivobook Pro 16 OLED 2023 K6602VU-LZ952WS Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),Asus,16.0,1000.0,0.0,16.0,3200.0,2000.0,235.8,0,Intel,Core I9,Nvidia,1,Windows,2192012.0
+Acer Nitro 5 AN515-47 Gaming Laptop (AMD Ryzen 7 7735HS/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1022861.0
+Apple MacBook Air 15 2023 Laptop (Apple M2/ 8GB/ 256GB SSD/ MacOS),Apple,8.0,256.0,0.0,15.3,2880.0,1864.0,224.2,0,Apple,Apple M2,Other,0,macOS,1661510.0
+HP Pavilion x360 14-ek1010TU Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11),HP,16.0,1000.0,0.0,14.0,1920.0,1080.0,157.4,1,Intel,Core I5,Intel,0,Windows,1095933.0
+MSI Stealth 17 A13VH-055IN Gaming Laptop (13th Gen Core i9/ 64GB/ 2TB SSD/ Win11 Home/ 12GB Graph),MSI,64.0,2000.0,0.0,17.3,3840.0,2160.0,254.7,0,Intel,Core I9,Other,0,Windows,7159340.0
+Acer Extensa EX215-23 NX.EH3SI.003 Laptop (Ryzen 5 7520U/ 8 GB/512 GB SSD/Win11 Home),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,467514.0
+Samsung Galaxy Book 3 NP750XFG-KA3IN Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,1198234.0
+Samsung Galaxy Book 3 Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Samsung,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,1022861.0
+HP Omen 17-ck1023TX Gaming Laptop (12th Gen Core i9/ 32GB/ 2TB SSD/ Win11/ 16GB Graph),HP,32.0,2000.0,0.0,17.3,2560.0,1440.0,169.8,0,Intel,Core I9,Nvidia,1,Windows,2864405.0
+Dell G15-5521 SE D560738WIN9B Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 6GB Graph),Dell,16.0,1000.0,0.0,15.6,2560.0,1440.0,188.3,0,Intel,Core I7,Nvidia,1,Windows,1459831.0
+Acer Aspire 5 A515-57G UN.K9TSI.002 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,774416.0
+Asus TUF Gaming A15 2022 FA577RE-HN055WS Gaming Laptop (AMD Ryzen 7 6800H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1052236.0
+Asus Vivobook S14 OLED S3402ZA-KM501WS Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I5,Intel,0,Windows,949789.0
+Dell G15-5520 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1078191.0
+Dell Precision 5550 Laptop (10th Gen Core i7/ 16GB/ 512GB SSD/ Win10 Pro/ 4GB Graph),Dell,16.0,512.0,0.0,15.6,1920.0,1200.0,145.1,0,Intel,Core I7,Nvidia,1,Windows,2703647.0
+Lenovo Thinkpad E16 21JN004GIG Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,16.0,1920.0,1080.0,137.7,0,Intel,Core I5,Intel,0,Windows,927867.0
+Infinix INBook Y4 Max Series YL613 Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win 11 Home),Infinix,8.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I3,Intel,0,Windows,555201.0
+Lenovo IdeaPad Slim 3 15IAH8 83ER00BCIN Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,780262.0
+HP Envy x360 15-fe0011TX Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 4GB Graphics),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core I7,Nvidia,1,Windows,1760887.0
+Lenovo Thinkpad E16 G1 21JN004DIG Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,16.0,1920.0,1080.0,137.7,0,Intel,Core I3,Intel,0,Windows,628272.0
+MSI Commercial 14 H A13MG-064IN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),MSI,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1285920.0
+HP 15-FC0029AU Laptop (AMD Ryzen 5 7520U/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,613658.0
+Lenovo IdeaPad 1 82V700ECIN Laptop (Celeron N4020/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,Intel,Celeron,Intel,0,Windows,448662.0
+Honor MagicBook X16 Pro 2024 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Honor,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Intel,0,Windows,1169005.0
+Honor MagicBook X14 Pro 2024 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Honor,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,876717.0
+Lenovo ThinkPad P14s 21K5S00700 Laptop (AMD Ryzen 7 Pro 7840U/ 32GB/ 512GB SSD/ Win11 Pro),Lenovo,32.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,AMD,Ryzen 7,AMD,0,Windows,1607436.0
+HP Envy x360 14-fa0038AU Laptop (AMD Ryzen 5 8640HS/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,AMD,Ryzen 5,AMD,0,Windows,1271306.0
+HP 15s-fq5327TU Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,547893.0
+MSI Stealth 14 AI Studio A1VGG-054IN Gaming Laptop (Intel Core Ultra 7 155H/ 32GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,32.0,1000.0,0.0,15.6,2880.0,1800.0,217.7,0,Intel,Core Ultra 7,Nvidia,1,Windows,3361163.0
+MSI Katana A15 AI B8VE-418IN Gaming Laptop (AMD Ryzen 7 8845HS/ 16GB/ 512GB SSD/ Win11 /6GB Graph),MSI,16.0,512.0,0.0,15.75,1920.0,1080.0,139.9,0,AMD,Ryzen 7,Nvidia,1,Windows,1534364.0
+MSI Cyborg 15 AI A1VEK-050IN Gaming Laptop (Intel Core Ultra 7 155H/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core Ultra 7,Nvidia,1,Windows,1578208.0
+MSI Cyborg 15 AI A1VEK-051IN Gaming Laptop (Intel Core Ultra 5 125H/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core Ultra 5,Nvidia,1,Windows,1461293.0
+MSI Cyborg 15 AI A1VFK-049IN Gaming Laptop (Intel Core Ultra 7 155H/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core Ultra 7,Nvidia,1,Windows,1680508.0
+MSI Raider GE78 HX 14VHG-805IN Gaming Laptop (14th Gen Core i9/ 32GB/ 2TB SSD/ Win11 Home/ 12GB Graph),MSI,32.0,2000.0,0.0,17.0,2560.0,1600.0,177.6,0,Intel,Core I9,Nvidia,1,Windows,4384170.0
+MSI Commercial 14 H A13MG vPro-065IN Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/Win11),MSI,32.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1607436.0
+MSI Thin A15 AI B7UCX-068IN Gaming Laptop (AMD Ryzen 5 7535H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,964403.0
+MSI Thin A15 AI B7UC-067IN Gaming Laptop (AMD Ryzen 5 7535H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,1052090.0
+MSI Thin A15 AI B7VE-066IN Gaming Laptop (AMD Ryzen 5 7535H/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,1198234.0
+MSI Thin A15 AI B7VE-065IN Gaming Laptop (AMD Ryzen 7 7735H/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1344377.0
+MSI Stealth 16 AI Studio A1VGG-057IN Gaming Laptop (Intel Core Ultra 9/ 32GB/ 2TB SSD/ Win11/ 8GB Graph),MSI,32.0,2000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core Ultra 9,Nvidia,1,Windows,3653451.0
+MSI Vector 17 HX A14VHG-806IN Gaming Laptop (14th Gen Core i9/ 32GB/ 2TB SSD/ Win11 Home/ 12GB Graph),MSI,32.0,2000.0,0.0,17.0,2560.0,1600.0,177.6,0,Intel,Core I9,Nvidia,1,Windows,4091882.0
+Chuwi HeroBook Plus Laptop (Intel Celeron N4020/ 8GB/ 256GB SSD/ Win11),Chuwi,8.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Celeron,Intel,0,Windows,277527.0
+HP Omen 16-wf0179TX Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),HP,16.0,1000.0,0.0,16.1,2560.0,1440.0,182.4,0,Intel,Core I7,Nvidia,1,Windows,1548979.0
+Infinix INBook X2 Slim XL23 Series Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win 11 Home),Infinix,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,482129.0
+Asus Vivobook S15 OLED S5504VA-MA951WS Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11),Asus,16.0,1000.0,0.0,15.6,2880.0,1620.0,211.8,0,Intel,Core I9,Intel,0,Windows,1617944.0
+MSI Modern 15 C13M-080IN Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,1022861.0
+MSI Modern 15 C13M-079IN Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11 Home),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I9,Intel,0,Windows,1169005.0
+MSI Modern 15 C13M-081IN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,876717.0
+Chuwi GemiBook Plus CWI620 Laptop (Intel Celeron N100/ 8GB/ 256GB SSD/ Win11 Home),Chuwi,8.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Celeron,Intel,0,Windows,321370.0
+HP Pavilion Plus 14-ew0116TU Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win 11),HP,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1030168.0
+MSI Commercial 14 H A13MG-070IN Laptop (13th Gen Core i7/ 16 GB/ 1TB SSD/Win11 Home),MSI,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1432064.0
+MSI Stealth 16 AI Studio A1VFG-058IN Gaming Laptop (Intel Core Ultra 7/ 32GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core Ultra 7,Nvidia,1,Windows,2922731.0
+MSI Modern 14 D13MG-073IN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),MSI,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,862103.0
+MSI Prestige 16 AI Studio B1VFG 2024 Laptop ( Intel Core Ultra 9/ 32GB/ 1TB SSD/ Win11/ 8GB Graphics),MSI,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core Ultra 9,Nvidia,1,Windows,2776587.0
+Lenovo LOQ 15IRH8 82XV00LTIN 2023 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1079740.0
+Lenovo IdeaPad Slim 3 82H803W7IN Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,518811.0
+Dell Inspiron 5620 ICC-C783534WIN8 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,16.0,1920.0,1080.0,137.7,0,Intel,Core I5,Intel,0,Windows,949789.0
+MSI Prestige 16 AI Studio B1VFG Laptop ( Intel Core Ultra 7/ 32GB/ 1TB SSD/ Win11/ 8GB Graphics),MSI,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core Ultra 7,Nvidia,1,Windows,2484300.0
+MSI Modern 14 D13MG-071IN Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11 Home),MSI,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I9,Intel,0,Windows,1154390.0
+MSI Modern 14 D13MG-072IN Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home),MSI,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1008247.0
+MSI Prestige 16 AI Evo B1MG Laptop ( Intel Core Ultra 7/ 16GB/ 1TB SSD/ Win11),MSI,16.0,1000.0,0.0,16.0,2561.0,1600.0,188.7,0,Intel,Core Ultra 7,Intel,0,Windows,1753580.0
+MSI Prestige 13 AI Evo A1MG 2024 Laptop (Intel Core Ultra 7/ 16GB/ 1TB SSD/ Win11 Home),MSI,16.0,1000.0,0.0,13.3,2880.0,1800.0,255.4,0,Intel,Core Ultra 7,Intel,0,Windows,1680508.0
+MSI Prestige 13 AI Evo A1MG Laptop (Intel Core Ultra 5/ 16GB/ 1TB SSD/ Win11 Home),MSI,16.0,1000.0,0.0,13.3,2880.0,1800.0,255.4,0,Intel,Core Ultra 5,Intel,0,Windows,1461293.0
+MSI Prestige 16 AI Studio B1VEG Laptop ( Intel Core Ultra 7/ 32GB/ 1TB SSD/ Win11/ 6GB Graphics),MSI,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core Ultra 7,Nvidia,1,Windows,2338156.0
+Asus ROG Strix SCAR 16 2024 G634JZR-CM932WS Gaming Laptop (14th Gen Core i9/ 32GB/ 2TB SSD/ Win11 Home/ 12GB Graph),Asus,32.0,2000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,4238026.0
+Asus TUF F17 FX706HF-NY040W Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I5,Nvidia,1,Windows,964403.0
+HP Pavilion 15-eh1147AU Laptop (AMD Ryzen 7 5700U/ 16GB/ 1TB SSD/ Win11 Home),HP,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,884024.0
+Asus Zenbook 14 OLED 2024 UX3405MA-PZ552WS Laptop (Intel Core Ultra 5/ 16GB/ 1TB SSD/ Win11 Home),Asus,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,1,Intel,Core Ultra 5,Intel,0,Windows,1503820.0
+Dell Vostro 3530 Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,584429.0
+Lenovo ThinkPad E14 21JKS0UA00 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1081318.0
+Lenovo Thinkbook 15 21DJA0FGIH Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,818260.0
+Lenovo IdeaPad Slim 5 14IMH9 83DA0043IN Laptop (Intel Core Ultra 5/ 16 GB RAM/ 1TB SSD/ Win 11),Lenovo,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core Ultra 5,Intel,0,Windows,1169005.0
+HP 14-ew0153TU Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home),HP,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I7,Intel,0,Windows,1432064.0
+Acer Swift Go 14 SFG14-72T Laptop (Intel Core Ultra 5 125H/ 16GB/ 512GB SSD/ Win11 Home),Acer,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core Ultra 5,Intel,0,Windows,1166213.0
+HP Spectre x360 16-aa0664TX Laptop (Intel Core Ultra 7/ 32GB/ 1TB SSD/ Win11/ 6GB Graph),HP,32.0,1000.0,0.0,16.0,2880.0,1800.0,212.3,1,Intel,Core Ultra 7,Nvidia,1,Windows,2864274.0
+Chuwi Ubook X Laptop (10th Gen Core i3/ 12GB/ 512GB SSD/ Win11),Chuwi,12.0,512.0,0.0,12.0,2160.0,1440.0,216.3,0,Intel,Core I5,Intel,0,Windows,584429.0
+HP Pavilion 15-eh1047AU Laptop (Ryzen 5 5500U/ 16GB/ 1TB SSD/ Win11 Home),HP,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,818260.0
+Acer Aspire Lite 15 AL15-52 Laptop (12th Gen Core i3/ 16GB/ 1TB SSD/ Win11),Acer,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,558986.0
+HP Omen 16-xd0010AX Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),HP,16.0,1000.0,0.0,16.1,1920.0,1080.0,136.8,0,AMD,Ryzen 7,Nvidia,1,Windows,1695254.0
+Infinix INBook Y4 Max Series YL613 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win 11 Home),Infinix,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Intel,0,Windows,774416.0
+Dell G15-5530 GN5530194YM001ORB1 Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ RTX 3050 6GB Graph),Dell,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1490521.0
+Lenovo IdeaPad Slim 3 15IAH8 83ER008HIN Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,803645.0
+Lenovo Yoga Slim 6 14IRH8 83E00014IN Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home),Lenovo,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1344377.0
+Lenovo Ideapad Slim 3 Chromebook 14IAN8 83BN001PHA Laptop (Intel Pentium N100/ 4GB/ 128GB eMMC/ Chrome OS),Lenovo,4.0,0.0,128.0,14.0,1366.0,768.0,111.9,0,Intel,Pentium,Intel,0,Chrome OS,411980.0
+Lenovo Ideapad Slim 3 Chrome 14M868 82XJ002LHA Laptop (MediaTek Kompanio 520/ 4GB/ 128GB eMMC/ Chrome OS),Lenovo,4.0,0.0,128.0,14.0,1366.0,768.0,111.9,0,Other,Other,Other,0,Chrome OS,233684.0
+Lenovo Ideapad Slim 3 Chrome 14M868 82XJ002RHA Laptop (MediaTek Kompanio 520/ 8GB/ 128GB eMMC/ Chrome OS),Lenovo,8.0,0.0,128.0,14.0,1366.0,768.0,111.9,0,Other,Other,Other,0,Chrome OS,262913.0
+Lenovo LOQ 15IRX9 83DV007JIN Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1242077.0
+Lenovo IdeaPad Slim 3 83EM0026IN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,867948.0
+Lenovo LOQ 15IRX9 83DV007HIN Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1461293.0
+HP Pavilion 15-eh3039AU Laptop ( AMD Ryzen 5 7530U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,854942.0
+Lenovo ThinkBook 14 21KG00AFIN Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win 11 Home),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,642887.0
+Asus TUF Gaming F17 FX706HF-HX044WS Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,8.0,512.0,0.0,17.0,1920.0,1080.0,129.6,0,Intel,Core I5,Nvidia,1,Windows,759802.0
+HP 15s-fr5010TU Laptop (12th Gen Core i5/8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,767255.0
+Asus Chromebook CM14 CM1402CM2A-EK0085 Laptop (MediaTek Kompanio 520/ 8GB/ 128GB eMMC/ Chrome OS),Asus,8.0,0.0,128.0,14.0,1920.0,1080.0,157.4,1,Other,Other,Other,0,Chrome OS,394442.0
+Lenovo LOQ 15IAX9I 83FQ0009IN Gaming Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,876717.0
+Lenovo ThinkPad E1 21JNS03P00 Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I3,Intel,0,Windows,730573.0
+Lenovo ThinkBook 15 G5 21JFA016IN Laptop (AMD Ryzen 5 7530U/ 16GB/ 512 GB SSD/ Win11),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,774416.0
+Lenovo ThinkBook 15 G5 21JF002PIN Laptop (AMD Ryzen 5 7530U/ 8GB/ 512 GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,584429.0
+HP Spectre x360 16-aa0665TU Laptop (Intel Core Ultra 7/ 32GB/ 2TB SSD/ Win11 Home),HP,32.0,2000.0,0.0,16.0,2880.0,1800.0,212.3,1,Intel,Core Ultra 7,Intel,0,Windows,2550064.0
+Acer Aspire Lite AL15-52 15 Laptop (12th Gen Core i5/ 16GB/ 1TB SSD/ Win11),Acer,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,719013.0
+HP Spectre x360 14-eu0666TU Laptop (Intel Core Ultra 7/ 32GB/ 1TB SSD/ Win11 Home),HP,32.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,1,Intel,Core Ultra 7,Intel,0,Windows,2338156.0
+HP Omen 16-wf1026TX Gaming Laptop (14th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),HP,16.0,1000.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I7,Nvidia,1,Windows,2579425.0
+Chuwi Gemibook X Pro Laptop (Intel Celeron N100/ 8 GB/ 256 GB SSD/ Win11 Home),Chuwi,8.0,256.0,0.0,14.1,1920.0,1080.0,156.2,0,Intel,Other,Intel,0,Windows,306756.0
+Asus VivoBook 14 X1400EA-EK543WS Notebook (11th Gen Core i5/16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,642887.0
+Acer Nitro V 15 ANV15-51 Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1070109.0
+Lenovo IdeaPad Slim 3 82X60013IN Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,642887.0
+Chuwi CoreBook X Laptop (10th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Chuwi,16.0,512.0,0.0,14.0,2160.0,1440.0,185.4,0,Intel,Core I5,Intel,0,Windows,511357.0
+Avita Liber Liber E AM14A2INL54F Laptop (AMD Ryzen 5 5500U/ 8GB/ 256GB SSD/ Win11 Home),Avita,8.0,256.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 5,AMD,0,Windows,481851.0
+Ultimus Lite NU14U3INC54BN Laptop (Celeron N4020/ 8GB/ 256GB SSD/ Win11 Home),Ultimus,8.0,256.0,0.0,14.1,1366.0,768.0,111.1,0,Intel,Celeron,Intel,0,Windows,233684.0
+Lenovo ThinkPad X1 Fold Gen 1 Laptop (Intel Core i5/ 8GB/ 1TB SSD/ Win10 Pro),Lenovo,8.0,1000.0,0.0,13.3,2048.0,1536.0,192.5,1,Intel,Core I5,Intel,0,Windows,2119086.0
+Lenovo IdeaPad Slim 3 15IRH8 83EM0025IN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,869410.0
+Dell G15-5530 Gaming Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),Dell,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1205541.0
+Dell G16 7630 Gaming Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),Dell,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,2740051.0
+HP Envy x360 15-fh0014AU Laptop (AMD Ryzen 5 7530U/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,AMD,Ryzen 5,AMD,0,Windows,1178504.0
+Infinix INBook Y2 Plus XL29 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win 11 Home),Infinix,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,365214.0
+HP Omen 16-wf0054TX Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 8GB Graph),HP,16.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I7,Nvidia,1,Windows,2213933.0
+MSI Prestige 13 AI Evo A1M Laptop (Intel Core Ultra 7/ 16GB/ 512GB SSD/ Win11 Home),MSI,16.0,512.0,0.0,13.3,1920.0,1200.0,170.2,0,Intel,Core Ultra 7,Intel,0,Windows,1666025.0
+Lenovo Ideapad Flex 5 14IAU7 82R700KHIN Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I3,Intel,0,Windows,789031.0
+Asus Zenbook 14 OLED UX3405 Laptop (Intel Core Ultra 9 / 16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core Ultra 9,Intel,0,Windows,2192012.0
+Acer Predator Triton Neo 16 Laptop (Intel Core Ultra 9 / 32GB/ 2TB SSD/ Win11 Home/ 8GB Graph),Acer,32.0,2000.0,0.0,16.0,3200.0,2000.0,235.8,0,Intel,Core Ultra 9,Nvidia,1,Windows,2922863.0
+Lenovo V14 82KAA0AMIH Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,Intel,Core I5,Intel,0,No OS,672116.0
+Lenovo IdeaPad Slim 3 82H803HQIN Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,714644.0
+Lenovo IdeaPad Slim 3 82H803LKIN Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,730705.0
+Lenovo IdeaPad 1 15ALC7 82R400ERIN Laptop (AMD Ryzen 5 5500U / 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,591737.0
+Asus Chromebook CX3402CBA-PQ0173 Laptop (12th Gen Core i3/ 8GB/ 128GB EMMC/ Chrome OS),Asus,8.0,0.0,128.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Chrome OS,511357.0
+Acer Nitro V16 Gaming Laptop (AMD Ryzen 7 8845HS/ 16GB/ 1TB SSD/ Win11/ 8GB Graphics),Acer,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,AMD,Ryzen 7,Nvidia,1,Windows,2190697.0
+MSI Thin GF63 11UC-1494IN Gaming Laptop (11th Gen Core i7/ 16GB/ 1TB 256GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,928014.0
+Huawei Qingyun L540 Laptop (Kirin 9006C/ 16GB/ 512GB SSD/ Kirin OS),Huawei,16.0,512.0,0.0,14.0,2160.0,1440.0,185.4,0,Other,Other,Other,0,Linux,1198365.0
+Lenovo Yoga Slim 6 14IRH8 83E00012INLaptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11 Home),Lenovo,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1189611.0
+Lenovo IdeaPad Slim 3i 82RK011EIN Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,913253.0
+Huawei MateBook 14s 2023 Laptop (13th Gen Core i9/ 16GB RAM/ 1TB SSD/ Win11 Home),Huawei,16.0,1000.0,0.0,14.2,2520.0,1680.0,213.3,1,Intel,Core I9,Intel,0,Windows,1183751.0
+"Dell Inspiron 3535 Laptop (AMD Ryzen R3-7320U,/ 8GB/ 512GB SSD/ Win11)",Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,503466.0
+Lenovo IdeaPad 1 14IGL7 82V6006EIN Laptop (Celeron N4020/ 8GB/ 256GB SSD/ Win11 Home),Lenovo,8.0,256.0,0.0,14.0,1366.0,768.0,111.9,0,Intel,Celeron,Intel,0,Windows,387135.0
+Acer Aspire 5 A515-58P Gaming Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,526103.0
+HP 15s-EQ2084AU Laptop (AMD Ryzen 7 5700U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,759656.0
+Lenovo IdeaPad Gaming 3 15IAH7 82S9017TIN Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,993632.0
+Lenovo Ideapad Slim 5 82XF0078IN Laptop (13th Gen Core i7/ 16 GB RAM/ 1 TB SSD/ Win 11),Lenovo,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Intel,0,Windows,1274228.0
+Dell Inspiron 7430 14 2 in 1 Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I3,Intel,0,Windows,832874.0
+Lenovo IdeaPad Slim 5 14IAH8 83BF0043IN Laptop (12th Gen Core i5/ 16GB/ 1TB SSD/ Win11),Lenovo,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,949789.0
+Lenovo Ideapad Slim 5 82XD006GIN Laptop (13th Gen Core i5/ 16 GB RAM/ 1TB SSD/ Win 11),Lenovo,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1084241.0
+Jio JioBook Cloud Laptop (Octa Core/ 4GB/ 64GB eMMC/ JioOS),Jio,4.0,0.0,64.0,11.6,1366.0,768.0,135.1,0,Other,Other,Other,0,Other,219201.0
+Dell Latitude 3520 DLCK3520BL Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Ubuntu),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Linux,518811.0
+Dell Inspiron 3520 IN3520RVTGV001ORB1 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,511357.0
+Lenovo Thinkpad E14 G4 21E3S00P00 Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,No OS,992317.0
+Lenovo IdeaPad Slim 3 82H803U0IN Laptop (11th Gen Core i3/ 8GB/ 256GB SSD/ Win11),Lenovo,8.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,460353.0
+MSI CreatorPro X17 HX A13VKS-249IN Laptop (13th Gen Core i9/ 64GB/ 4TB SSD/ Win11 Pro/ 12GB Graph),MSI,64.0,4000.0,0.0,17.0,2560.0,1600.0,177.6,0,Intel,Core I9,Nvidia,1,Windows,7599335.0
+Acer Aspire Lite 15 AL15-51 2023 Laptop (11th Gen Core i5/ 16GB/ 1TB SSD/ Win11),Acer,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,730719.0
+Lenovo Thinkpad P16s 21BTS0DG00 Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Pro),Lenovo,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Intel,0,Windows,1987542.0
+Lenovo ThinkPad X1 Carbon 21HMS00000 Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Pro),Lenovo,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,3200405.0
+Avita Liber AM15A2INT56F Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Avita,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,450620.0
+Acer Aspire Lite AL15-52 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,660570.0
+Acer Aspire Lite AL15-52 2023 Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,620965.0
+Avita Pura S101 Laptop (Celeron N4020/ 8GB/256GB SSD/ Win11 Home),Avita,8.0,256.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Celeron,Intel,0,Windows,282043.0
+Apple MacBook Pro 16 2023 Laptop (Apple M3 Pro/ 36GB/ 512GB SSD/ macOS),Apple,36.0,512.0,0.0,16.2,3456.0,2234.0,254.0,0,Apple,Apple M3 Pro,Other,0,macOS,4236711.0
+Apple MacBook Pro 14 2023 Laptop (Apple M3/ 8GB/ 1TB SSD/ macOS),Apple,8.0,1000.0,0.0,14.2,3024.0,1964.0,253.9,0,Apple,Apple M3,Other,0,macOS,2579293.0
+Apple MacBook Pro 14 2023 Laptop (Apple M3 Pro/ 18GB/ 1TB SSD/ macOS),Apple,18.0,1000.0,0.0,14.2,3024.0,1964.0,253.9,0,Apple,Apple M3 Pro,Other,0,macOS,3288091.0
+Apple MacBook Pro 16 2023 Laptop (Apple M3 Pro/ 18GB/ 512GB SSD/ macOS),Apple,18.0,512.0,0.0,16.2,3456.0,2234.0,254.0,0,Apple,Apple M3 Pro,Other,0,macOS,3369931.0
+Apple MacBook Pro 14 2023 Laptop (Apple M3 Max/ 36GB/ 1TB SSD/ macOS),Apple,36.0,1000.0,0.0,14.2,3024.0,1964.0,253.9,0,Apple,Apple M3 Max,Other,0,macOS,4233642.0
+Acer Aspire 5 A515-57 NX.K3JSI.006 Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,686730.0
+HP 15s-fq2510tu Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,742265.0
+Lenovo Yoga Slim 7i Carbon 13IRP8 83AY003CIN Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home),Lenovo,16.0,1000.0,0.0,13.3,2560.0,1600.0,227.0,1,Intel,Core I7,Intel,0,Windows,1800346.0
+Lenovo Ideapad Gaming 3 15ARH7 82SB00QJIN Laptop (AMD Ryzen 5 7535HS / 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,860787.0
+Dell Inspiron 3520 IN3520P9K46002ORS1 Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,540586.0
+Lenovo IdeaPad Gaming 3 Gen 6 82K2028QIN Laptop (AMD Ryzen 5 5500H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,736419.0
+Avita Pura S102 Laptop (Celeron N4020/ 8GB/ 512GB SSD/ Win11 Home),Avita,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Celeron,Intel,0,Windows,292799.0
+HP Spectre x360 14-ef2036TU Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,13.5,3000.0,2000.0,267.1,1,Intel,Core I7,Intel,0,Windows,2265215.0
+HP Omen 16-xd0005AX Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),HP,16.0,1000.0,0.0,16.1,1920.0,1080.0,136.8,0,AMD,Ryzen 7,Nvidia,1,Windows,1557747.0
+HP ProBook 440 G9 821M3PA Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,Intel,Core I5,Intel,0,Windows,1154537.0
+Dell Latitude 3540 Laptop (13th Gen Core i5/ 8GB/ 256GB SSD/ Win11 Pro),Dell,8.0,256.0,0.0,15.6,1366.0,720.0,99.0,0,Intel,Core I5,Intel,0,Windows,1421980.0
+Acer Aspire Lite AL15-51 15 2023 Laptop (11th Gen Core i5/ 8GB/ 1TB SSD/ Win11),Acer,8.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,657501.0
+HP 15s-FR5012TU Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,569815.0
+Lenovo S14 Gen 3 82TW000VIH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,No OS,715944.0
+HP Victus 15-fa1134TX Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1380913.0
+Infinix INBook Y1 Plus 15 XL28 Laptop (10th Gen Core i5/ 8GB/ 512GB SSD/ Win 11 Home),Infinix,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,379828.0
+Microsoft Surface Laptop Go 3 XK1-00045 (12th Gen Core i5/ 8GB RAM/ 256 GB SSD/ Win 11),Microsoft,8.0,256.0,0.0,12.4,1536.0,1024.0,148.9,1,Intel,Core I5,Intel,0,Windows,1154390.0
+Acer Aspire 5 A514-56M NX.KH6SI.001 Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Acer,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,875402.0
+HP Victus 15-FA1098TX Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,862234.0
+Acer Aspire Lite AL15-41 Laptop (AMD Ryzen 5 5500U/ 16GB/ 1TB SSD/ Win11),Acer,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,566892.0
+Dell Inspiron 7430 IC7430MH5K0M01ORS1 Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I5,Intel,0,Windows,1300534.0
+Gigabyte G5 MF-E2IN313SHLaptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 6GB Graph),Gigabyte,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1066704.0
+HP Victus 15-fb1002AX Gaming Laptop (AMD Ryzen 5 7535HS/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,772370.0
+HP Pavilion Plus 16-ab0456TX Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win 11/ 6GB Graphics),HP,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,1826784.0
+HP 15s-er2004AU Laptop (AMD Ryzen 7 5700U/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,737880.0
+Lenovo IdeaPad Gaming 3 82K101LJIN Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,765794.0
+Dell Inspiron 3530 IN3530RMD8W001ORS1 Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11 Home),Dell,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,979018.0
+HP Omen 16-XD0007ax Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),HP,16.0,1000.0,0.0,16.1,1920.0,1080.0,136.8,0,AMD,Ryzen 7,Nvidia,1,Windows,1519750.0
+Asus Vivobook Pro 15 OLED M6500QC-LK751WS Laptop (Ryzen 7 5800HS/ 16GB/ 1TB SSD/ Win11/ 4GB Graph),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1125162.0
+MSI Vector GP68 HX 13VG-214IN Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),MSI,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,2703515.0
+Asus Vivobook Go 14 E1404FA-NK547WS Laptop (Ryzen 5 7520U/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 5,AMD,0,Windows,642887.0
+Lenovo Yoga 7 82YL008HIN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I5,Intel,0,Windows,1332686.0
+Acer Aspire 3 A315-24P NX.KDESI.00B Laptop (AMD Ryzen 5 7520U/ 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,479206.0
+Asus Vivobook 15X OLED M3504YA-LK552WS Laptop (AMD Ryzen 5 7530U/ 16GB/ 1TB SSD/ Win11 Home),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Intel,0,Windows,818260.0
+Lenovo Legion Slim 5 82Y9009JIN Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),Lenovo,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,AMD,Ryzen 7,Nvidia,1,Windows,1931876.0
+Asus Vivobook 16 2023 X1605ZAB-MB342WS Laptop (12th Gen Core i3/ 16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I3,Intel,0,Windows,599044.0
+MSI Thin GF63 11SC-1629IN Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,657501.0
+Asus Vivobook 15X OLED M3504YA-LK741WS Laptop (AMD Ryzen 7 7730U/ 16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,919976.0
+Lenovo IdeaPad 3 15IAU7 82RK00WXIN Laptop (12th Gen Core i3/ 8GB/ 256GB SSD/ Win11 Home),Lenovo,8.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,482129.0
+Lenovo IdeaPad 1 15AMN7 82VG00ERIN Laptop (AMD Ryzen 3 7320U / 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,471899.0
+Asus BR1100CKA-GJ0746W Laptop (Celeron N4500/ 8GB/ 128GB SSD/ Win11 Home),Asus,8.0,128.0,0.0,11.6,1366.0,768.0,135.1,0,Intel,Celeron,Intel,0,Windows,240991.0
+Asus Vivobook 16X K3605ZU-MB542WS Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Nvidia,1,Windows,1096079.0
+Asus Vivobook 16X K3605VU-MB541WS Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Nvidia,1,Windows,1315149.0
+Lenovo IdeaPad Gaming 3 15IHU6 82K101R9IN Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,920692.0
+Asus Vivobook Go 14 E1404FA-NK543WS Laptop (Ryzen 5 7520U/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 5,AMD,0,Windows,670654.0
+HP 250 G9 7M657PA Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),HP,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,Intel,Core I3,Intel,0,Windows,495428.0
+Lenovo IdeaPad Gaming 3 82SB00V5IN Laptop (AMD Ryzen 7 6800H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,979018.0
+Acer Aspire Lite 15 2023 AL15-51 Laptop (11th Gen Core i7/ 16GB/ 1TB SSD/ Win11),Acer,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,781855.0
+Lenovo Yoga 7 82YL0095IN Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11 Home),Lenovo,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,1,Intel,Core I5,Intel,0,Windows,1332686.0
+Asus Vivobook Pro 15 OLED M6500QC-LK741WS Laptop (Ryzen 7 5800HS/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1081318.0
+Acer Chromebook CB314-3H NX.K04SI.008 Laptop (Intel Celeron N4500/ 8GB/ 64GB SSD/ Chrome OS),Acer,8.0,64.0,0.0,14.0,1080.0,1920.0,157.4,0,Intel,Celeron,Intel,0,Chrome OS,328678.0
+Asus Vivobook Go 14 E410KA-EK013W Laptop (Celeron N4500/ 8GB/ 256GB SSD/ Win11 Home),Asus,8.0,256.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Other,Intel,0,Windows,350599.0
+Dell Inspiron 7430 2 in 1 2023 Laptop (13th Gen Core i3/ 8GB/ 256GB SSD/ Win11),Dell,8.0,256.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I3,Intel,0,Windows,796338.0
+Lenovo IdeaPad Gaming 3 15ACH6 82K20289IN Laptop (AMD Ryzen 5 5500H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,708652.0
+Ultimus Pro NU14U3INC43BN-CS Laptop (Celeron N4020/ 4GB/ 128GB SSD/ Win11 Home),Ultimus,4.0,128.0,0.0,14.1,1366.0,768.0,111.1,0,Intel,Celeron,Intel,0,Windows,204455.0
+Dell Inspiron 3520 IN3520KTMFJS01ORS1 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,533279.0
+Zebronics Pro Series Z ZEB-NBC 4S 2023 Laptop (12th Gen Core i5 / 8GB/ 512GB SSD/ Win11 Home),Zebronics,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,467514.0
+HP Omen 17-ck2011TX Gaming Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11/ 16GB Graph),HP,32.0,1000.0,0.0,17.3,2560.0,1440.0,169.8,0,Intel,Core I9,Nvidia,1,Windows,4968877.0
+Primebook PBMTWIFI11064 Wi-Fi Laptop (MediaTek MT8183/ 4GB/ 64B eMMC/ Prime OS),Primebook,4.0,0.0,64.0,11.6,1366.0,768.0,135.1,0,Other,Other,Other,0,Other,175226.0
+Acer Nitro V ANV15-51 UN.QNASI.002 Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,964403.0
+Acer One 11 Z8-284 UN.013SI.032 Laptop ( Intel Celeron N4500/ 8GB/ 256GB SSD/ Win11 Home),Acer,8.0,256.0,0.0,11.6,1366.0,768.0,135.1,0,Intel,Celeron,Intel,0,Windows,292142.0
+Zebronics ZEB-NBC 5S Laptop (12th Gen Core i7 / 16GB/ 512GB SSD/ Win11 Home),Zebronics,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,599044.0
+HP 15s-fy5007TU Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,730573.0
+Acer Nitro V ANV15-51 NH.QNASI.001 Gaming Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,935175.0
+HP Pavilion Plus 14-ey0789AU Laptop (AMD Ryzen 7 7840H/ 16GB/ 1TB SSD/ Win 11),HP,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,0,AMD,Ryzen 7,AMD,0,Windows,1300534.0
+HP Omen 17-cm2002TX Gaming Laptop (13th Gen Core i7/ 16 GB RAM/ 512 GB SSD/ Win 11/ 8 GB Graphics),HP,16.0,512.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I7,Nvidia,1,Windows,2221241.0
+HP Omen 16-u0022TX Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),HP,16.0,512.0,0.0,16.1,2560.0,1600.0,187.5,0,Intel,Core I7,Nvidia,1,Windows,2359420.0
+Lenovo Yoga Slim 6 14IRH8 83E00015IN Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11 Home),Lenovo,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1183619.0
+Lenovo Yoga Slim 6 83E00006IN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1171928.0
+Lenovo IdeaPad Pro 5 83AQ005SIN Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),Lenovo,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,1595745.0
+Lenovo IdeaPad Gaming 3 82K2027CIN Laptop (AMD Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,759802.0
+Asus TUF Gaming F17 FX706HF-HX019W Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I5,Nvidia,1,Windows,949789.0
+Lenovo IdeaPad 1 15ALC7 82R400BSIN Laptop (AMD Ryzen 5 5500U / 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,555201.0
+Acer One 11 Z8-284 UN.013SI.033 Laptop ( Intel Celeron N4500/ 8GB/ 128GB SSD/ Win11 Home),Acer,8.0,128.0,0.0,11.6,1366.0,768.0,135.1,0,Intel,Celeron,Intel,0,Windows,262913.0
+HP 15s-fy5006TU Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,526103.0
+Dell Inspiron 5430 IN5430FR0KC001ORS1 Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,866487.0
+Lenovo Yoga Slim 6 14IRH8 83E00007IN Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1549125.0
+Lenovo IdeaPad 1 82VG00ESIN Laptop (AMD Ryzen 5 7520U / 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,581506.0
+Lenovo Legion Pro 5 82WM00B7IN Gaming Laptop ( AMD Ryzen 7 7745HX/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),Lenovo,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,AMD,Ryzen 7,Nvidia,1,Windows,2399536.0
+Lenovo Legion Pro 7 2023 82WQ007TIN Gaming Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11 Home/ 12GB Graph),Lenovo,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,4369556.0
+HP Pavilion 14-dv2153TU Laptop (12th Gen Core i5/ 16GB/ 1TB SSD/ Win 11),HP,16.0,1000.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,979018.0
+Lenovo Legion 5 Pro 82JQ010EIN Laptop (AMD Ryzen 7 5800H/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),Lenovo,16.0,512.0,0.0,16.0,2560.0,1600.0,188.7,0,AMD,Ryzen 7,Nvidia,1,Windows,1511055.0
+Lenovo IdeaPad Slim 5 82XD005RIN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1055013.0
+Lenovo Legion Slim 5 82YA00DXIN Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),Lenovo,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,2034176.0
+MSI CreatorPro Z16 HX B13VKTO-214IN Laptop (13th Gen Core i9/ 64GB/ 2TB SSD/ Win11/ RTX 3000 Ada),MSI,64.0,2000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,5991752.0
+Lenovo IdeaPad 5 Pro 82SN00F0IN Gaming Laptop (AMD Ryzen 7 6800HS/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,16.0,2560.0,1600.0,188.7,0,AMD,Ryzen 7,Nvidia,1,Windows,1282763.0
+Lenovo Yoga 7 82YL0099IN Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home),Lenovo,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,1,Intel,Core I7,AMD,0,Windows,1668817.0
+HP 14s-dr3002TU Laptop (Intel Celeron N4500/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,Intel,Celeron,Intel,0,Windows,365214.0
+Lenovo IdeaPad Gaming 3 82SB00V2IN Laptop (AMD Ryzen 5 6600H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,901883.0
+Acer TravelMate P2 TMP214-53 Business Laptop (11th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home),Acer,16.0,1000.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Intel,0,Windows,730573.0
+Primebook S Wi-Fi Laptop (MediaTek MT8183/ 4GB/ 128GB eMMC/ Prime OS),Primebook,4.0,0.0,128.0,11.6,1366.0,768.0,135.1,0,Other,Other,Other,0,Other,189841.0
+Lenovo IdeaPad 3 15IAU7 82RK00XDIN Laptop (12th Gen Core i3/ 8GB/ 256GB SSD/ Win11 Home),Lenovo,8.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,474968.0
+Acer C734 NX.H8VSI.004 Chromebook Laptop (Celeron N4500/ 4GB/ 64GB eMMC/ Chrome OS),Acer,4.0,0.0,64.0,11.6,1280.0,1024.0,141.3,0,Intel,Celeron,Intel,0,Chrome OS,292142.0
+Lenovo IdeaPad Flex 5 14IRU8 82Y0004TIN Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I7,Intel,0,Windows,1285920.0
+MSI Bravo 15 B7ED-011IN Gaming Laptop (AMD Ryzen 7 7735HS/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,1,Windows,1169005.0
+Lenovo IdeaPad Gaming 3 82K101PCIN Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,741125.0
+Asus ROG Strix G15 G513RC-HN251WS Gaming Laptop (AMD Ryzen 7 6800H/ 16GB/ 1TB SSD/ Win11/ 4GB Graph),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1227462.0
+Lenovo IdeaPad Slim 1 82VG00EVIN Laptop (AMD Ryzen 3 7320U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,467660.0
+Asus Vivobook 16 2023 X1605VA-MB957WS Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11 Home),Asus,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I9,Intel,0,Windows,1398436.0
+HP Zbook FireFly 14 G8 4F0W6PA Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 ),HP,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,1313833.0
+Dell Inspiron 15 3511 IN35117W5CCS01ORB1 Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,656040.0
+Asus Vivobook S14 Flip TN3402QA-LZ551WS Laptop (AMD Ryzen 5 5600H/ 16GB/ 1TB SSD/Win11),Asus,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,1,AMD,Ryzen 5,AMD,0,Windows,935175.0
+Lenovo IdeaPad Gaming 3 82SB00V3IN Laptop (AMD Ryzen 5 6600H/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,933699.0
+Asus Vivobook S14 Flip TN3402QA-LZ751WS Laptop (AMD Ryzen 7/ 16GB/ 1TB SSD/Win11),Asus,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,1,AMD,Ryzen 7,AMD,0,Windows,1008247.0
+Lenovo Thinkpad T14 Laptop (AMD R7 Pro 4750U/ 16GB/ 512GB SSD/ Win 10 Pro),Lenovo,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 7,AMD,0,Windows,1315295.0
+Lenovo IdeaPad Gaming 3 82K2028AIN Laptop (AMD Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,679423.0
+Dell Vostro 3520 Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,628272.0
+HP 255 G9 724N9EA Laptop (AMD Athlon Silver 3050U/ 4GB/ 256GB SSD/ Win11),HP,4.0,256.0,0.0,15.6,1366.0,768.0,100.5,0,AMD,Athlon,AMD,0,Windows,311140.0
+Lenovo IdeaPad 1 15AMN7 82VG00EQIN Laptop (AMD Athlon 7120U / 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,AMD,Athlon,AMD,0,Windows,394442.0
+Dell Vostro 3530 Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,814021.0
+Lenovo V14 G4 Laptop (AMD Ryzen 3 7320U / 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 3,AMD,0,Windows,423671.0
+Lenovo Thinkpad E15 G4 21DJA0Y0IN Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,847488.0
+Lenovo V15 G3 82TTA02UIH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,657501.0
+MSI Creator Z16 HX B13VFTO-215IN Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/ Win11/ RTX4060),MSI,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,3215019.0
+Dell Vostro 3525 Laptop (AMD Ryzen 5-5500U/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,540586.0
+Asus ROG Strix G16 2023 G614JJ-N3086WS Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Nvidia,1,Windows,1358992.0
+Asus ROG Strix G16 2023 G614JJ-N3088WS Gaming Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),Asus,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Nvidia,1,Windows,1388221.0
+MSI Creator Pro M16 B13VJ-1272IN Gaming Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/ Win 11/ 8GB Graph),MSI,32.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Nvidia,1,Windows,3653451.0
+Lenovo IdeaPad Slim 3i 82X70032IN Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,637041.0
+HP 240 G9 821J4PA Laptop (12th Gen Core i5/ 8GB/ 512 GB SSD/ Win11),HP,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,Intel,Core I5,Intel,0,Windows,942482.0
+Lenovo IdeaPad Flex 5 Gen 8 82XX0070IN Laptop (AMD Ryzen 5 7530U/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,AMD,Ryzen 5,AMD,0,Windows,920560.0
+Dell Inspiron 3530 15 Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11 Home),Dell,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,971126.0
+Lenovo IdeaPad 3 82H802L3IN Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,514894.0
+HP ZBook Firefly 16 G9 6V2X7PA Workstation PC Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11),HP,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Intel,0,Windows,1812184.0
+Asus ROG Strix G17 G713RC-HX109WS Gaming Laptop (AMD Ryzen 7 6800H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,17.3,1920.0,1080.0,127.3,0,AMD,Ryzen 7,Nvidia,1,Windows,1169005.0
+Lenovo IdeaPad Slim 3 82H803HPIN Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,694037.0
+HP Victus 15-fa1132TX Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,876717.0
+Infinix INBook X2 Slim Series XL23 2023 Laptop (11th Gen Core i5/ 16GB/ 1TB SSD/ Win 11 Home),Infinix,16.0,1000.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,540586.0
+Lenovo IdeaPad Gaming 3 15IHU6 82K101PCIN Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,745188.0
+Acer Aspire Lite 15 AL15-51 Laptop (11th Gen Core i3/16GB/ 512GB SSD/ Win11),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,518796.0
+Lenovo Yoga 6 13ABR8 83B2007UIN Laptop (AMD Ryzen 7 7730U/ 16GB/ 1TB SSD/ Win11 Home),Lenovo,16.0,1000.0,0.0,13.3,1920.0,1200.0,170.2,1,AMD,Ryzen 7,AMD,0,Windows,1259614.0
+Lenovo IdeaPad Flex 5 82R900D4IN Laptop (AMD Ryzen 7 5700U/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,AMD,Ryzen 7,AMD,0,Windows,949789.0
+Ultimus Neo NU14U3INT54BN Laptop (10th Gen Core i3/ 8GB/ 256GB SSD/Win11 Home),Ultimus,8.0,256.0,0.0,14.1,1920.0,1080.0,156.2,0,Intel,Core I3,Intel,0,Windows,321517.0
+Microsoft Surface Laptop Go 3 (12th Gen Core i5/ 16 GB RAM/ 256 GB SSD/ Win 11),Microsoft,16.0,256.0,0.0,12.4,1536.0,1024.0,148.9,1,Intel,Core I5,Intel,0,Windows,1315149.0
+HP Victus 15-fb0158AX Gaming Laptop (AMD Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,1,Windows,737880.0
+Lenovo Legion Slim 5 16APH8 82Y90042IN Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11/ 8GB Graph),Lenovo,16.0,512.0,0.0,16.0,2560.0,1600.0,188.7,0,AMD,Ryzen 7,Nvidia,1,Windows,1885110.0
+Lenovo Legion Slim 5 82Y9009KIN Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Lenovo,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,AMD,Ryzen 7,Nvidia,1,Windows,1668817.0
+HP Pavilion x360 14-ek1021TU Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,1,Intel,Core I7,Intel,0,Windows,1315149.0
+HP Victus 15-fa1062TX Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1417596.0
+Lenovo S14 Gen 3 82TW001DIH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,701344.0
+Lenovo Yoga Pro 7 82Y700A2IN Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home),Lenovo,16.0,1000.0,0.0,14.5,2560.0,1600.0,208.2,0,Intel,Core I7,Intel,0,Windows,1533049.0
+HP 15-fc0027AU Laptop (AMD Ryzen 3 7320U/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,540586.0
+Lenovo Legion Slim 5 16APH8 82Y9008MIN Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11/ 8GB Graph),Lenovo,16.0,512.0,0.0,16.0,2560.0,1600.0,188.7,0,AMD,Ryzen 7,Nvidia,1,Windows,1914339.0
+Acer Aspire 5 A515-58M NX.KHFSI.003 Gaming Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,599044.0
+HP Spectre 17-cs0097nr Foldable Laptop (12th Gen Core i7/ 16 GB RAM/ 1 TB SSD/ Win 11),HP,16.0,1000.0,0.0,17.0,1920.0,2560.0,188.2,1,Intel,Core I7,Intel,0,Windows,6064971.0
+Asus VivoBook 15 X515MA-BR022WS Laptop (Celeron N4020/ 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,Intel,Celeron,Intel,0,Windows,401749.0
+Fujitsu CH 4ZR1L82433 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Fujitsu,16.0,512.0,0.0,13.3,1920.0,1080.0,165.6,0,Intel,Core I5,Intel,0,Windows,874028.0
+Asus VivoBook 15 X1500EA-EJ311W Laptop (11th Gen Core i3/ 8GB/ 256GB SSD/ Win11),Asus,8.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,423671.0
+Fujitsu CH 4ZR1L82434 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Fujitsu,16.0,512.0,0.0,13.3,1920.0,1080.0,165.6,0,Intel,Core I7,Intel,0,Windows,1022861.0
+Asus Vivobook 15 X1502ZA-EJ993WS Laptop (12th Gen Core i3/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,584429.0
+Asus Vivobook 15X OLED M3504YA-LK752WS Laptop (AMD Ryzen 7 7730U/ 16GB/ 1TB SSD/ Win11 Home),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,920560.0
+Asus Vivobook 15 X1504ZA-NJ542WS Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,745188.0
+HP Pavilion 15-eg3018TU Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11 Home),HP,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,1066704.0
+Acer Nitro V ANV15-51 Gaming Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 6GB Graph),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1110547.0
+HP 15s-fq3066TU Laptop (Intel Celeron N4500/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,Intel,Celeron,Intel,0,Windows,423671.0
+Asus Vivobook Pro 15 M6500RC-HN741WS Laptop (AMD Ryzen 7 6800H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1066704.0
+HP Victus 15-fb1016AX Gaming Laptop (AMD Ryzen 5 7535HS/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,913399.0
+Lenovo Ideapad 3 15ITL06 82H803GUIN Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,539125.0
+Lenovo Yoga 7 82YM0074IN Laptop (AMD Ryzen 7 7735U/ 16GB/ 1TB SSD/ Win11 Home),Lenovo,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,1,AMD,Ryzen 7,AMD,0,Windows,1376529.0
+Lenovo IdeaPad 3 82H803HRIN Laptop (11th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,876717.0
+Asus Vivobook Pro 15 M6500QC-HN551WS Laptop (AMD Ryzen 5 5600HS/ 16 GB RAM/ 1 TB SSD/ Win 11/ 4 GB Graphics),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,1022861.0
+Lenovo Thinkpad E15 21E6S07S00 Laptop (12th Gen Core i5/ 16 GB RAM/ 512 GB SSD/ Win 11),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,1139776.0
+Asus Vivobook Pro 15 M6500QC-HN751WS Laptop (AMD Ryzen 7 5800HS/ 16 GB RAM/ 1 TB SSD/ Win 11/ 4 GB Graphics),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1066704.0
+Lenovo Ideapad Slim 5 82XF007CIN Laptop (13th Gen Core i5/ 16 GB RAM/ 1 TB SSD/ Win 11),Lenovo,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Intel,0,Windows,1052090.0
+HP 255 G9 841W6PA Laptop (AMD Ryzen 3 3250U/ 8 GB RAM/ 512 GB SSD/ FreeDOS),HP,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,AMD,Ryzen 3,AMD,0,No OS,350731.0
+Lenovo IdeaPad Slim 5i 83BG000DIN Laptop (12th Gen Core i5/ 16 GB RAM/ 512 GB SSD/ Win 11),Lenovo,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Intel,0,Windows,908869.0
+Asus Vivobook 16X 2023 K3605ZC-MBN752WS Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 4GB Graph),Asus,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Nvidia,1,Windows,1212848.0
+Lenovo IdeaPad Slim 3 82RK00VVIN Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,555201.0
+Gigabyte G5 MF-F2IN313SH Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),Gigabyte,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1052090.0
+HP Victus 15-FB1001AX Gaming Laptop (AMD Ryzen 5 7535HS/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,803645.0
+Dell Inspiron 3530 IN3530RW8JY001ORS1 Laptop (13th Gen Core i5/ 8GB/ 1TB SSD/ Win11 Home),Dell,8.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,846027.0
+Dell Inspiron 3520 IN3520KTMFJS1ORGR1 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,569815.0
+Acer Aspire 7 A715-76G NH.QMYSI.001 Gaming Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,759802.0
+Lenovo Legion 9i 2023 Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11/ 16GB Graph),Lenovo,32.0,1000.0,0.0,16.0,3200.0,2000.0,235.8,0,Intel,Core I9,Nvidia,1,Windows,5845740.0
+Asus TUF Gaming F15 90NR0GW1-M00F00 Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 4GB Graph),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1271306.0
+HP 250 G9 7M659PA Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),HP,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,Intel,Core I3,Intel,0,Windows,511357.0
+Asus Vivobook 16 2023 X1605ZAB-MB322WS Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I3,Intel,0,Windows,595376.0
+Asus Vivobook 16X 2023 K3605ZV-MBN741WS Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Nvidia,1,Windows,1461293.0
+Asus Chromebook CX1400FKA-EC0158 Laptop (Celeron N4500/ 4GB/ 64GB eMMC/ Chrome OS),Asus,4.0,64.0,0.0,14.0,1920.0,1080.0,157.4,1,Intel,Celeron,Intel,0,Chrome OS,376335.0
+Asus Chromebook CX1400CKA-EK0257 Laptop (Celeron N4500/ 4GB/ 64GB eMMC/ Chrome OS),Asus,4.0,64.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Celeron,Intel,0,Chrome OS,219070.0
+Lenovo IdeaPad 1 15IGL7 82V700BSIN Laptop (Celeron N4020/ 8GB/ 256GB SSD/ Win11 Home),Lenovo,8.0,256.0,0.0,15.6,1366.0,768.0,100.5,0,Intel,Celeron,Intel,0,Windows,387135.0
+Gigabyte G6 KF Gaming Laptop (13th Gen Core i7/ 16 GB RAM/ 512 GB SSD/ Win 11/ 8 GB Graphics),Gigabyte,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Nvidia,1,Windows,1899870.0
+HP 15s-eq2132AU Laptop (AMD Ryzen 5 5500U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,674454.0
+Gigabyte G5 KF-E3IN313SH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 8GB Graph),Gigabyte,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1271306.0
+Lenovo IdeaPad Flex 5 82Y0004YIN Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I3,Intel,0,Windows,865026.0
+Lenovo ThinkBook 15 G3 ACL 21A4003KUS Laptop (AMD Ryzen 7 5700U/ 16GB/ 512 GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,715959.0
+Lenovo IdeaPad Slim 5 82XX007MIN Laptop (AMD Ryzen 7 7730U/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,AMD,Ryzen 7,AMD,0,Windows,1011169.0
+Lenovo IdeaPad Slim 5 14IAH8 83BF000UIN Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,872333.0
+Acer Predator Helios Neo 16 2023 PHN16-71 Gaming Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),Acer,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I9,Nvidia,1,Windows,2630443.0
+Lenovo IdeaPad Slim 5 82XE0072IN Laptop (AMD Ryzen 7 7730U/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,AMD,Ryzen 7,AMD,0,Windows,894254.0
+Lenovo IdeaPad Slim 3 82XQ008UIN Laptop (AMD Ryzen 5 7520U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,603428.0
+Lenovo IdeaPad Slim 3 82XQ0096IN Laptop (AMD Ryzen 5 7520U/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,672116.0
+Lenovo V15 G3 IAP 82TT004VIH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,No OS,634264.0
+Asus Vivobook 14X OLED 2023 K3405VCB-KM951WS Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11/4 GB Graphics),Asus,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I9,Nvidia,1,Windows,1607436.0
+Asus Vivobook 16X K3605ZC-MBN541WS Laptop (12th Gen Core i5/ 16 GB RAM/ 512 GB SSD/ Win 11/ 4 GB Graphics),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Nvidia,1,Windows,993632.0
+Asus Vivobook 14X K3405ZF-LY541WS Laptop (12th Gen Core i5/ 16 GB RAM/ 512 GB SSD/ Win 11/ 4 GB Graphics),Asus,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Nvidia,1,Windows,949789.0
+MSI Thin GF63 11UC-1291IN Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,920560.0
+MSI Katana 15 B12UDXK-1004IN Gaming Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1256691.0
+Asus Vivobook Pro 15 OLED M6500QC-LK541WS Laptop (Ryzen 5 5600H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,1008247.0
+Acer TMP214-41-G3 UN.VSQSI.006 Notebook (AMD Ryzen 5 5500U/ 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,AMD,Ryzen 5,AMD,0,Windows,438285.0
+Asus Vivobook Go 14 2023 E1404FA-NK327WS Laptop (Ryzen 3 7320U / 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 3,AMD,0,Windows,496743.0
+HP Victus 15-fa0187TX Gaming Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 4GB Graph),HP,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1256691.0
+Acer TMP214-41-G3 UN.VSQSI.007 Notebook (AMD Ryzen 5 5500U/ 16GB/ 512GB SSD/ Win11 Home),Acer,16.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,AMD,Ryzen 5,AMD,0,Windows,540586.0
+Asus VivoBook 15 X1504ZA-NJ326WS Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,525972.0
+HP Victus15-fb0147AX Gaming Laptop (Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,1,Windows,715959.0
+Dell Vostro 3520 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,496743.0
+Dell Inspiron 5430 IN54308DXWP001ORS1 Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11),Dell,16.0,1000.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Intel,0,Windows,1198234.0
+HP 15S-EQ1550AU Laptop (AMD Ryzen 3 3250U/ 8 GB RAM/ 512 GB SSD/ Win 11),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,496889.0
+HP Omen 16-wf0056TX 834U0PA Gaming Laptop (13th Gen Core i7/ 16 GB RAM/ 512 GB SSD/ Win 11/ 8 GB Graphics),HP,16.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I7,Nvidia,1,Windows,2243162.0
+Asus Vivobook Pro 15 M6500QF-HN541WS Creator Laptop (AMD Ryzen 5 5600H/ 16 GB RAM/ 512 GB SSD/ Win 11/ 4 GB Graphics),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,838866.0
+Lenovo IdeaPad Slim 5 14IAH8 83BF0045IN Laptop (12th Gen Core i5/ 16GB/ 1TB SSD/ Win11),Lenovo,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,920560.0
+MSI Modern 14 C12M-459IN Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),MSI,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Intel,0,Windows,789323.0
+Wings Nuvobook S1 Laptop (11th Gen Core i3/ 8GB/ 256GB SSD/ Win11),Wings,8.0,256.0,0.0,15.6,1080.0,1920.0,141.2,0,Intel,Core I3,Intel,0,Windows,350599.0
+Wings Nuvobook S2 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Wings,8.0,512.0,0.0,15.6,1080.0,1920.0,141.2,0,Intel,Core I3,Intel,0,Windows,365214.0
+Wings Nuvobook Pro Laptop (11th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Wings,16.0,512.0,0.0,14.0,1080.0,1920.0,157.4,0,Intel,Core I7,Intel,0,Windows,876717.0
+Lenovo IdeaPad Slim 5 16IRL8 82XF003GIN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Intel,0,Windows,1025784.0
+MSI Stealth 16 Mercedes AMG A13VG-264IN Gaming Laptop (13th Gen Core i9/ 32GB/ 2TB SSD/ Win11/ 8GB Graph),MSI,32.0,2000.0,0.0,16.0,3840.0,2400.0,283.0,0,Intel,Core I9,Nvidia,1,Windows,4069961.0
+Ultimus Elite NU14U3INF56BN-CS Laptop (10th Gen Core i5 / 8GB/ 512GB SSD/ Win11 Home),Ultimus,8.0,512.0,0.0,14.1,1920.0,1080.0,156.2,0,Intel,Core I5,Intel,0,Windows,438285.0
+Acer Aspire 3 Spin 14 NX.KENSI.002 Laptop (Intel Core i3 N305/ 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I3,Intel,0,Windows,584429.0
+MSI Stealth 16 Mercedes AMG A13VF-265IN Gaming Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11/ 8GB Graph),MSI,32.0,1000.0,0.0,16.0,3840.0,2400.0,283.0,0,Intel,Core I9,Nvidia,1,Windows,3215019.0
+MSI Thin GF63 11UCX-1492IN Gaming Laptop (11th Gen Core i5/ 16GB/ 1TB 256GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,832874.0
+MSI Thin GF63 11UCX-1491IN Gaming Laptop (11th Gen Core i5/ 16GB/ 1TB 512GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,905946.0
+Infinix INBook X3 Slim XL422 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win 11 Home),Infinix,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,540586.0
+Lenovo IdeaPad Slim 5 82XD003NIN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,981941.0
+Infinix INBook X3 Slim Series XL422 Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win 11 Home),Infinix,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Intel,0,Windows,642887.0
+Lenovo IdeaPad Slim 5i 82XD0040IN Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1245000.0
+Lenovo IdeaPad Slim 5 16IRL8 82XF003JIN Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,16.0,1920.0,1080.0,137.7,0,Intel,Core I7,Intel,0,Windows,1230385.0
+Lenovo V15 82KB00RJIH Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,715959.0
+Dell Inspiron 3520 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,533425.0
+Dell Inspiron 3530 2023 Laptop (13th Gen Core i3/ 8GB/ 1TB SSD/ Win11 Home),Dell,8.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,745334.0
+Dell Inspiron 7430 2 in 1 Touch Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11),Dell,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I5,Intel,0,Windows,1212848.0
+Dell Vostro 3430 Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,562508.0
+Dell Inspiron 13 5330 Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11),Dell,16.0,1000.0,0.0,13.3,2560.0,1600.0,227.0,0,Intel,Core I7,Intel,0,Windows,1549110.0
+Dell Inspiron 7430 2023 2 in 1 Laptop (13th Gen Core i5/ 8GB/ 1TB SSD/ Win11),Dell,8.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I5,Intel,0,Windows,1022861.0
+Dell Vostro 3430 VN3430RHXFG001ORB1 Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Pro),Dell,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,832874.0
+Dell Inspiron 3535 2023 Laptop (AMD Ryzen R5-7520U/ 8GB/ 1TB SSD/ Win11),Dell,8.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,657501.0
+Dell Inspiron 5330 2023 Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11),Dell,16.0,1000.0,0.0,13.3,2560.0,1600.0,227.0,0,Intel,Core I5,Intel,0,Windows,1278613.0
+HP Victus 15-FB0142AX Gaming Laptop (AMD Ryzen 5 5600H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,1008378.0
+HP Pavilion 15-eg3017TU Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11 Home),HP,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,1030168.0
+MSI Katana 17 B12VFK-673IN Gaming Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,16.0,1000.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I7,Nvidia,1,Windows,1622051.0
+MSI Thin GF63 11UCX-1496IN Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,745188.0
+MSI Katana 17 B12VFK-668IN Gaming Laptop (12th Gen Core i7/ 8GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,8.0,1000.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I7,Nvidia,1,Windows,1578208.0
+MSI Thin GF63 11SC-1493IN Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,672116.0
+MSI Thin GF63 12VF-663IN Gaming Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 8GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1432064.0
+MSI Thin GF63 11UCX-1497IN Gaming Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,701344.0
+MSI Thin GF63 12VE-664IN Gaming Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1329763.0
+MSI Pulse 17 B13VGK-652IN Gaming Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,16.0,1000.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I9,Nvidia,1,Windows,2688901.0
+MSI Katana 17 B12VGK-672IN Gaming Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,16.0,1000.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I7,Nvidia,1,Windows,1972796.0
+MSI Pulse 17 B13VGK-666IN Gaming Laptop (13th Gen Core i7/ 8GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,8.0,1000.0,0.0,17.3,2560.0,1440.0,169.8,0,Intel,Core I7,Nvidia,1,Windows,1885110.0
+HP Omen 16-u0023TX Gaming Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11 Home/ 8GB Graph),HP,32.0,1000.0,0.0,16.1,2560.0,1600.0,187.5,0,Intel,Core I9,Nvidia,1,Windows,3478078.0
+HP Victus 15-fa1064TX Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1600129.0
+HP Victus 15-fa1060TX Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1461293.0
+HP Victus 15-fb0153AX Gaming Laptop (AMD Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,1,Windows,745188.0
+Lenovo IdeaPad Slim 5 82XE004RIN Laptop (AMD Ryzen 5 7530U/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,AMD,Ryzen 5,AMD,0,Windows,821182.0
+Asus VivoBook 14 2023 X1404ZA-NK321WS Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,525972.0
+HP Dragonfly G4 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,13.5,1920.0,1280.0,170.9,1,Intel,Core I7,Intel,0,Windows,3386826.0
+Chuwi CoreBook X Pro Laptop (10th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Chuwi,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,482260.0
+HP Envy x360 13-bf0141tu Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,13.3,2880.0,1800.0,255.4,1,Intel,Core I7,Intel,0,Windows,1490521.0
+Lenovo IdeaPad Slim 3 82XQ008VIN Laptop (AMD Ryzen 5 7520U/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,642887.0
+HP Omen 16-wd0770TX Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),HP,16.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I5,Nvidia,1,Windows,1329763.0
+Lenovo IdeaPad Slim 5i 82XF003CIN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Intel,0,Windows,1008393.0
+Asus Vivobook 16X 2023 K3605ZC-MBN741WS Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Nvidia,1,Windows,1139776.0
+Acer Predator 16 NH.QLUSI.005 Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),Acer,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,2338156.0
+Asus Vivobook Pro 15 M6500QFB-LK541WS Laptop (AMD Ryzen 5 5600H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,876717.0
+Dell Inspiron 3520 IN3520KTMFJ001ORS1 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,518665.0
+HP Victus 15-fb0134AX Gaming Laptop (AMD Ryzen 5 5600H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,1,Windows,797346.0
+Asus Vivobook Pro 15 M6500QFB-LK742WS Laptop (Ryzen 7 5800H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,979018.0
+MSI Prestige 16 A13UCX-250IN Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 4GB Graphic),MSI,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,1753580.0
+HP Victus 15-fa0188TX Gaming Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1169005.0
+Lenovo IdeaPad Slim 5 82XD003PIN Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,993632.0
+Lenovo LOQ 15IRH8 82XV00F7IN 2023 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 8GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1329763.0
+HP Pavilion x360 14-ek1074TU Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,1,Intel,Core I5,Intel,0,Windows,1052090.0
+Lenovo LOQ 15IRH8 82XV00F6IN 2023 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1256691.0
+Lenovo LOQ 15IRH8 82XV00F5IN 2023 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1169005.0
+HP 15s-fr2515TU Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,537663.0
+Lenovo LOQ 15APH8 82XT004JIN 2023 Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1358992.0
+MSI Vector GP68HX 13VH-072IN Gaming Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11/ 12GB Graph),MSI,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,4164954.0
+Asus Vivobook 15 X1502ZA-EJ545WS Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,759802.0
+Lenovo LOQ 15IRH8 82XV00BQIN 2023 Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1464215.0
+Lenovo LOQ 15APH8 82XT009CIN 2023 Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11/ 8GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1709737.0
+HP Omen 16-wf0111TX Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),HP,16.0,1000.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I7,Nvidia,1,Windows,1848705.0
+MSI Vector GP78HX 13VI-409IN Gaming Laptop (13th Gen Core i9/ 32GB/ 2TB SSD/ Win11 Home/ 16GB Graph),MSI,32.0,2000.0,0.0,17.0,2560.0,1600.0,177.6,0,Intel,Core I9,Nvidia,1,Windows,5041817.0
+HP Omen 16-xf0059AX Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11/ 8GB Graph),HP,16.0,512.0,0.0,16.0,1920.0,1080.0,137.7,0,AMD,Ryzen 7,Nvidia,1,Windows,1652741.0
+HP Omen 16-wf0055TX Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 8GB Graph),HP,16.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I7,Nvidia,1,Windows,1936260.0
+Infinix INBook X2 Plus Laptop (11th Gen Core i7/ 16GB/ 1TB SSD/ Win 11 Home),Infinix,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,730573.0
+HP 240 G8 689U2PA Business Laptop (11th Gen Core i3/ 8GB/ 512 GB SSD/ Win11),HP,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,Intel,Core I3,Intel,0,Windows,715827.0
+Acer Nitro 5 AN515-58 NH.QFHSI.008 Gaming Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,964403.0
+Lenovo LOQ 2023 Gaming Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 8GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1315280.0
+Acer Aspire Lite AL15-51 2023 Laptop (AMD Ryzen 5 5500U/ 8GB/ 512GB SSD/ Win11),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,509297.0
+Dell XPS 15 9530 Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),Dell,16.0,1000.0,0.0,15.6,3456.0,2160.0,261.2,1,Intel,Core I7,Nvidia,1,Windows,3361163.0
+Lenovo Yoga Book 9i 2023 82YQ001DIN Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11),Lenovo,16.0,1000.0,0.0,13.3,2880.0,1800.0,255.4,1,Intel,Core I7,Intel,0,Windows,3258862.0
+Dell Inspiron 5330 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,13.3,2560.0,1600.0,227.0,0,Intel,Core I7,Intel,0,Windows,1307841.0
+Dell Inspiron 5330 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,13.3,2560.0,1600.0,227.0,0,Intel,Core I5,Intel,0,Windows,1132469.0
+Dell Inspiron 5518 D560667WIN9S Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 2GB Graph),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,946998.0
+Asus Vivobook 15 X1504ZA-NJ321WS Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,524510.0
+Acer Nitro 5 AN515-58 NH.QFHSI.007 Gaming Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1271306.0
+Lenovo Legion Y9000X 2023 Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11/ 8GB Graph),Lenovo,32.0,1000.0,0.0,16.0,3200.0,2000.0,235.8,0,Intel,Core I9,Nvidia,1,Windows,2177397.0
+Jio JioBook NB1112MM BLU 2023 Netbook Laptop (Octa Core/ 4GB/ 64GB eMMC/ JioOS),Jio,4.0,0.0,64.0,11.6,1366.0,768.0,135.1,0,Other,Other,Other,0,Other,211894.0
+HP Omen 16-u0005TX Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),HP,16.0,1000.0,0.0,16.1,2560.0,1600.0,187.5,0,Intel,Core I7,Nvidia,1,Windows,2922731.0
+Lenovo IdeaPad Slim 5i 82XF003DIN Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Intel,0,Windows,1315295.0
+Dell Inspiron 5425 Laptop (AMD Ryzen 75825U/ 16GB/ 512GB SSD/ Win11) 84 votes,Dell,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 7,AMD,0,Windows,825567.0
+Dell Alienware X16 R1 2023 Gaming Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win 11/ 12GB Graph),Dell,32.0,1000.0,0.0,16.0,3200.0,1800.0,229.5,0,Intel,Core I9,Nvidia,1,Windows,4734915.0
+Dell Alienware X16 Gaming Laptop (13th Gen Core i9/ 32GB/ 2TB SSD/ Win 11/ 16GB Graph),Dell,32.0,2000.0,0.0,16.0,3200.0,1800.0,229.5,0,Intel,Core I9,Nvidia,1,Windows,6634785.0
+MSI Prestige 14H B12UCX-412IN Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/Win11 Home/ 4GB Graphic),MSI,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Nvidia,1,Windows,1169005.0
+MSI Modern 15 B12M-613IN Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,504050.0
+MSI Modern 15 B11M-063IN Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,511357.0
+Dell Alienware m16 2023 Gaming Laptop (AMD Ryzen 7 7745HX/ 16GB/ 1TB SSD/ Win 11/ 8GB Graph),Dell,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,AMD,Ryzen 7,Nvidia,1,Windows,2912501.0
+Dell Alienware M18 R1 2023 Gaming Laptop (13th Gen Core i9/ 64GB/ 1TB SSD/ Win 11/ 16GB Graph),Dell,64.0,1000.0,0.0,18.0,3200.0,1800.0,204.0,0,Intel,Core I9,Nvidia,1,Windows,6590942.0
+Lenovo Yoga 6 83B2005TIN Laptop (AMD Ryzen 5 7530U/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,13.3,1920.0,1200.0,170.2,1,AMD,Ryzen 5,AMD,0,Windows,1084241.0
+HP 15s-fy5005TU Laptop (12th Gen Core i3/ 8GB/ 1TB SSD/ Win11 Home),HP,8.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,599175.0
+LG Gram 14 2023 14Z90R-G.CH54A2 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),LG,16.0,512.0,0.0,14.0,1200.0,1920.0,161.7,0,Intel,Core I5,Intel,0,Windows,1315149.0
+Asus ROG Zephyrus G16 2023 GU603ZU-N3023WS Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 6GB Graph),Asus,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,1680508.0
+Acer Aspire 5 A515-58M Gaming Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graphic),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,803645.0
+Dell Alienware m16 Gaming Laptop (AMD Ryzen 9 7845HX/ 32GB/ 2TB SSD/ Win 11/ 12GB Graph),Dell,32.0,2000.0,0.0,16.0,1920.0,1200.0,141.5,0,AMD,Ryzen 9,Nvidia,1,Windows,4432397.0
+Acer Nitro 16 AN16-41 Gaming Laptop (AMD Ryzen 7 7840HS/ 16GB/ 512GB SSD/ Win11 Home/ 8GB Graph),Acer,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,AMD,Ryzen 7,Nvidia,1,Windows,1899724.0
+Asus TUF Gaming F17 FX707ZC4-HX067W Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I5,Nvidia,1,Windows,1081318.0
+HP 15s-fy5004TU Laptop (12th Gen Core i3/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,588960.0
+Asus Vivobook 16X 2023 K3605ZF-MBN741WS Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Nvidia,1,Windows,1300534.0
+Lenovo IdeaPad Slim 3 82XQ008GIN Laptop (AMD Ryzen 5 7520U/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,610735.0
+Asus Vivobook 14X K3405ZFB-KM752WS Laptop (12th Gen Core i7 /16GB/ 1TB SSD/Win11/ 4GB Graphic),Asus,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I7,Nvidia,1,Windows,1169005.0
+Lenovo IdeaPad Flex 5 82XX007KIN Laptop (AMD Ryzen 5 7530U/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,AMD,Ryzen 5,AMD,0,Windows,964403.0
+Acer Aspire Lite AL15-51 2023 Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,622573.0
+HP ZBook Firefly 16 G9 2023 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Intel,0,Windows,1629577.0
+Acer Aspire Lite 2023 AL15-51 Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,605036.0
+Fujitsu UH-X 4ZR1L12856 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Fujitsu,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1315149.0
+HP ZBook Firefly 14 G9 2023 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1583498.0
+HP ZBook Firefly 16 G9 2023 Workstation PC Laptop (12th Gen Core i5/ 16GB/ 1TB SSD/ Win11/ 4GB Graphics),HP,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Nvidia,1,Windows,1848632.0
+HP ZBook Studio G9 16 Workstation WQUXGA Laptop (12th Gen Core i9/ 32GB/ 1TB SSD/ Win11/ 6GB Graph),HP,32.0,1000.0,0.0,16.0,3840.0,2400.0,283.0,0,Intel,Core I9,Nvidia,1,Windows,4272472.0
+HP ZBook Firefly 14 G9 WUXGA Laptop (12th Gen Core i5/ 16GB/ 1TB SSD/ Win11 ),HP,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1628364.0
+HP ZBook Firefly 14 G9 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 ),HP,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1413211.0
+HP ZBook Studio G9 WUXGA Workstation Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),HP,16.0,1000.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I7,Nvidia,1,Windows,3827815.0
+HP ZBook Studio G9 2023 Workstation WQUXGA Laptop (12th Gen Core i9/ 32GB/ 1TB SSD/ Win11/ 12GB Graph),HP,32.0,1000.0,0.0,16.0,3840.0,2400.0,283.0,0,Intel,Core I9,Nvidia,1,Windows,5712968.0
+HP 15s-fq3073TU Laptop Intel Pentium Silver N6000/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,Intel,Pentium,Intel,0,Windows,452900.0
+HP ZBook Studio G9 Workstation WQUXGA Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),HP,16.0,1000.0,0.0,16.0,3840.0,2400.0,283.0,0,Intel,Core I7,Nvidia,1,Windows,3607050.0
+LG UltraPC 16 16U70R-G.AH56A2 Laptop (AMD Ryzen5-7530U/ 16GB/ 512GB SSD/ Win11),LG,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,1,AMD,Ryzen 5,AMD,0,Windows,1144292.0
+LG Gram 14 2023 14Z90R-G.CH75A2 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),LG,16.0,512.0,0.0,14.0,1200.0,1920.0,161.7,0,Intel,Core I7,Intel,0,Windows,1723022.0
+HP ZBook Studio G9 Workstation Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),HP,16.0,1000.0,0.0,16.0,3840.0,2400.0,283.0,0,Intel,Core I7,Nvidia,1,Windows,4064305.0
+Lenovo IdeaPad 1 82V6005CIN Laptop (Celeron N4020/ 4GB/ 256GB SSD/ Win11 Home),Lenovo,4.0,256.0,0.0,11.6,1366.0,768.0,135.1,0,Intel,Celeron,Intel,0,Windows,328678.0
+Acer Nitro 5 AN515-58 UN.QFHSI.026 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1022861.0
+Asus ROG Zephyrus G14 GA402NJ-L8094WS Gaming Laptop (AMD Ryzen 7 7735HS/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Asus,16.0,512.0,0.0,14.0,2560.0,1600.0,215.6,0,AMD,Ryzen 7,Nvidia,1,Windows,1315149.0
+LG gram360 16 Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11),LG,16.0,1000.0,0.0,16.0,1600.0,2560.0,188.7,1,Intel,Core I7,Intel,0,Windows,2228679.0
+Dell Inspiron 14 5430 2023 Laptop (13th Gen Core i5/ 8GB/ 1TB SSD/ Win11),Dell,8.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,905946.0
+HP 255 G8 6E3Z0PA Laptop (Ryzen 3 3250U/ 8GB/512GB SSD/ Dos),HP,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,AMD,Ryzen 3,AMD,0,No OS,349868.0
+Asus Vivobook 15 2023 X1504VA-NJ544WS Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,862103.0
+Dell Vostro 5630 IN5630P8YRR001ORS1 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,16.0,1920.0,1080.0,137.7,0,Intel,Core I5,Intel,0,Windows,1154244.0
+Dell Inspiron 2023 14 5430 Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11),Dell,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,1034552.0
+Dell Inspiron 5430 Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11),Dell,16.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1267506.0
+Infinix Zerobook 13 ZL513 2023 Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/ Win 11 Home),Infinix,32.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,979018.0
+Lenovo S14 Gen 3 82TW001CIH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,693453.0
+MSI Katana GF66 12UCOK 2023 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1022861.0
+Lenovo ThinkPad E14 21JRS00Y00 Laptop (AMD Ryzen 3 7330U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,AMD,Ryzen 3,AMD,0,Windows,628272.0
+Lenovo IdeaPad Gaming 3 82K101LHIN Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,759948.0
+Lenovo ThinkBook 15 21JF002CIN Laptop (AMD Ryzen 3 7330U/ 8 GB/ 512 GB SSD/ DOS),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,No OS,464738.0
+Lenovo ThinkPad T14 Gen 2 20W0S16Q00 Laptop (11th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Pro/ 2GB Graph),Lenovo,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Nvidia,1,Windows,1417581.0
+Lenovo IdeaPad Gaming 3 15ACH6 82K2022YIN Laptop (AMD Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,935175.0
+Lenovo ThinkPad E14 21JRS00T00 Laptop (AMD Ryzen 5 7530U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,AMD,Ryzen 5,AMD,0,Windows,1013435.0
+Asus Vivobook 15 OLED 2023 X1505VAU-LK543WS Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,949789.0
+HP Envy x360 15-fh0015AU Laptop (AMD Ryzen 5 7530U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,AMD,Ryzen 5,AMD,0,Windows,1147083.0
+HP Envy x360 15-fe0027TU Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core I5,Intel,0,Windows,1293227.0
+HP Envy x360 15-fe0028TU Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core I5,Intel,0,Windows,1402835.0
+HP Envy x360 15-fh0016AU Laptop (AMD Ryzen 5 7530U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,AMD,Ryzen 5,AMD,0,Windows,1263998.0
+HP Envy x360 15-fh0019AU Laptop (AMD Ryzen 7 7730U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,AMD,Ryzen 7,AMD,0,Windows,1250992.0
+Acer Aspire Lite AL15-51 Laptop (11th Gen Core i3/ 8GB/ 256GB SSD/ Win11),Acer,8.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,452900.0
+HP 14-em0027AU Laptop (AMD Ryzen 5 7520U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 5,AMD,0,Windows,715959.0
+Asus Vivobook 15 X1502ZA-EJ523WS Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,715959.0
+HP Envy x360 15-ew0041TU Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core I5,Intel,0,Windows,1212848.0
+Dell Inspiron 7430 2 in 1 Laptop (13th Gen Core i3/ 8GB/ 1TB SSD/ Win11),Dell,8.0,1000.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I3,Intel,0,Windows,854795.0
+HP 14-em0025AU Laptop (AMD Ryzen 3 7320U/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 3,AMD,0,Windows,540586.0
+HP Pavilion Plus 14-eh1047TU Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win 11),HP,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I7,Intel,0,Windows,1446678.0
+Asus Vivobook 14X K3405ZFB-KM541WS Laptop (12th Gen Core i5 /16GB/512GB SSD/Win11),Asus,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I5,Nvidia,1,Windows,993632.0
+Lenovo Thinkbook 15 21DJ00EXIH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Other,0,Windows,789031.0
+Lenovo Thinkpad E15 21E6S05B00 Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,960896.0
+Lenovo ThinkPad E14 21JRS00U00 Laptop (AMD Ryzen 5 7530U/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 5,AMD,0,Windows,749572.0
+Lenovo IdeaPad Gaming 3 82K2025LIN Laptop (AMD Ryzen 5 5600H/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,1066704.0
+Acer Aspire Lite AL15-51 UN.431SI.252 Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,473360.0
+MSI Stealth 15 A13VF-074IN Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,16.0,1000.0,0.0,15.6,2560.0,1440.0,188.3,0,Intel,Core I7,Nvidia,1,Windows,2513528.0
+Infinix Zerobook 13 ZL513 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win 11 Home),Infinix,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,876717.0
+HP Envy 15-fe0032TU Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11),HP,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core I7,Intel,0,Windows,1709883.0
+Dell Inspiron 3535 Laptop (AMD Ryzen R5-7520U/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,656040.0
+HP 14-gr0000TU Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,664808.0
+HP 15s-ey2001AU Laptop (AMD Ryzen 7 5700U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,810952.0
+HP 14-hr0001AU Laptop (AMD Ryzen 5 7520U/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 5,AMD,0,Windows,649420.0
+Lenovo Ideapad Flex 5i 14IAU7 82R70067IN Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,1,Intel,Core I3,Intel,0,Windows,853480.0
+HP Envy 15-fe0030TU Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,1,Intel,Core I7,Intel,0,Windows,1607436.0
+HP Zbook Power G4-A 2023 ZHAN 99 Laptop (AMD Ryzen 5 6600H/ 16GB/ 1TB 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,1688809.0
+HP Zbook Power G4-A ZHAN 99 2023 Laptop (AMD Ryzen 5 6600H/ 32GB/ 1TB SSD/ Win11/ 4GB Graph),HP,32.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,2004129.0
+HP 14-hr0000AU Laptop (AMD Ryzen 5 7520U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 5,AMD,0,Windows,701344.0
+Chuwi CoreBook X Laptop (10th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Chuwi,8.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I3,Intel,0,Windows,365214.0
+Asus ROG Zephyrus G14 2023 GA402XU-N2045WS Gaming Laptop (AMD Ryzen 9 7940HS/ 16GB/ 1TB SSD/ Win11/ 6GB Graph),Asus,16.0,1000.0,0.0,14.0,2560.0,1600.0,215.6,0,AMD,Ryzen 9,Nvidia,1,Windows,2133686.0
+Asus TUF Gaming F15 FX506HF-HN026W Gaming Laptop (11th Gen Core i5/ 8GB/ 1TB SSD/ Win11/ 4GB Graph),Asus,8.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,774416.0
+Dell Inspiron 5430 2023 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Intel,0,Windows,1240747.0
+Lenovo ThinkBook 15 G5 21JFA00QIN Laptop (AMD Ryzen 7 7730U/ 8 GB/ 512 GB SSD/ DOS),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,No OS,678108.0
+Ninkear A16 Gaming Laptop (AMD Ryzen 7 7735HS/ 32 GB RAM/ 2 TB SSD/ Win 11),Ninkear,32.0,2000.0,0.0,16.0,2560.0,1600.0,188.7,0,AMD,Ryzen 7,AMD,0,Windows,1169136.0
+Lenovo IdeaPad Gaming 3 82K2022VIN Laptop (AMD Ryzen 5-5600H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,929329.0
+Lenovo IdeaPad Gaming 3 15IHU6 82K101M5IN Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,803645.0
+HP 14-em0026AU Laptop (AMD Ryzen 5 7520U/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 5,AMD,0,Windows,634264.0
+MSI GF75 Thin 10SCXR-007IN Laptop (10th Gen Core i7/ 8GB/ 512GB SSD/ Win10/ 4GB Graph),MSI,8.0,512.0,0.0,17.3,1920.0,1080.0,127.3,0,Intel,Core I7,Nvidia,1,Windows,1220301.0
+MSI Cyborg 15 A12VF-049IN Gaming Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 8GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1607436.0
+Dell Vostro 5620 Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,16.0,1920.0,1080.0,137.7,0,Intel,Core I3,Intel,0,Windows,685400.0
+Lenovo ThinkPad E14 Gen 4 21E3S06Q00 Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,No OS,701476.0
+Asus TUF Gaming F15 2022 FX507ZC4-HN116W Gaming Laptop (12th Gen Core i5/ 16GB/512GB SSD/ Win11 / 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1066704.0
+Lenovo IdeaPad Slim 3 82XQ008EIN Laptop (AMD Ryzen 3 7320U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,476283.0
+Acer Aspire 3 A315-510P Laptop (Intel Core i3 N305/ 8GB/ 256GB SSD/ Win11 Home),Acer,8.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,466184.0
+Dell Inspiron 16 5635 Laptop (AMD Ryzen 5 7530U/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,AMD,Ryzen 5,AMD,0,Windows,818260.0
+Razer Blade 14 2023 Gaming Laptop (AMD Ryzen 9 7940HS/ 32GB/ 1TB SSD/ Win11 Home/ 8GB Graph),Razer,32.0,1000.0,0.0,14.0,2560.0,1600.0,215.6,0,AMD,Ryzen 9,Nvidia,1,Windows,2922731.0
+MSI Thin GF63 11UCX-1476IN Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,752495.0
+Acer Nitro 5 AN515-58 NH.QLZSI.001 Gaming Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1315149.0
+Asus Vivobook 16X 2023 K3605ZF-MBN524WS Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Asus,8.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Nvidia,1,Windows,847488.0
+Acer Aspire 5 A514-56M 2023 Gaming Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I5,Intel,0,Windows,789031.0
+MSI Bravo 15 C7VFK-087IN Gaming Laptop (AMD Ryzen 7 7735HS/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Other,0,Windows,1461293.0
+MSI Bravo 15 C7UDXK-092IN Gaming Laptop (AMD Ryzen 7 7735HS/ 16 GB RAM/ 512 GB SSD/ Win 11/ 6 GB Graphics),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,1388367.0
+MSI Bravo 15 C7UCXK-095IN Gaming Laptop (AMD Ryzen 5 7535HS/ 8 GB RAM/ 512 GB SSD/ Win 11/ 4 GB Graphics),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,789031.0
+MSI Bravo 15 C7UDXK-093IN Gaming Laptop (AMD Ryzen 5 7535HS/ 16 GB RAM/ 512 GB SSD/ Win 11/ 6 GB Graphics),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,1095933.0
+MSI Bravo 17 C7VFK-034IN Gaming Laptop (AMD Ryzen 7 7735HS/ 16GB/ 1TB SSD/ Win11 Home/8GB Graph),MSI,16.0,1000.0,0.0,17.3,1920.0,1080.0,127.3,0,AMD,Ryzen 7,Other,0,Windows,1578208.0
+Asus TUF Gaming F15 2022 FX507ZC4-HN115W Gaming Laptop (12th Gen Core i5/ 8GB/512GB SSD/ Win11 / 4GB Graph),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1037475.0
+MSI Bravo 17 C7VEK-035IN Gaming Laptop (AMD Ryzen 7 7735HS/ 16GB/ 1TB SSD/ Win11 Home/ 6GB Graph),MSI,16.0,1000.0,0.0,17.3,1920.0,1080.0,127.3,0,AMD,Ryzen 7,Other,0,Windows,1388221.0
+MSI Thin GF63 11UCX-1471IN Gaming Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,715959.0
+MSI Bravo 15 C7VEK-088IN Gaming Laptop (AMD Ryzen 7 7735HS/ 16GB/ 1TB SSD/ Win11 Home/ 6GB Graph),MSI,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Other,0,Windows,1358992.0
+Asus Vivobook 15 X1504ZA-NJ521WS Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,699883.0
+MSI Bravo 15 C7VEK-089IN Gaming Laptop (AMD Ryzen 5 7535HS/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Other,0,Windows,1139776.0
+HP 255 G9 7M654PA Laptop (12th Gen Core i3/ 8GB/ 512 GB SSD/ Win11),HP,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,Intel,Core I3,AMD,0,Windows,568500.0
+HP Pavilion 15-eg3079TU Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Pro),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,1022861.0
+Dell Inspiron 5620 ICC-C783531WIN8 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 2GB Graph),Dell,16.0,512.0,0.0,16.0,1920.0,1080.0,137.7,0,Intel,Core I5,Nvidia,1,Windows,1011169.0
+Lenovo ThinkPad T14 2022 Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Pro),Lenovo,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,0,Intel,Core I7,Intel,0,Windows,1388221.0
+MSI Modern 14 C12M-670IN Laptop (12th Gen Core i7/ 8GB/ 512GB SSD/ Win11 Home) Price,MSI,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Intel,0,Windows,891331.0
+Dell XPS 17 9730 Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11/ 8GB Graph),Dell,32.0,1000.0,0.0,17.0,3840.0,2400.0,266.4,1,Intel,Core I9,Nvidia,1,Windows,5195268.0
+MSI Thin GF63 11UC-1475IN Gaming Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,759802.0
+MSI Thin GF63 11UC-1474IN Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,759802.0
+Dell XPS 17 9730 Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/ Win11/ 8GB Graph),Dell,32.0,1000.0,0.0,17.0,3840.0,2400.0,266.4,1,Intel,Core I7,Nvidia,1,Windows,4435320.0
+Dell XPS 13 Plus 9320 2023 Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/ Win11),Dell,32.0,1000.0,0.0,13.4,3840.0,2400.0,337.9,1,Intel,Core I7,Intel,0,Windows,2959267.0
+MSI Prestige 13 Evo A12M-085IN Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/Win11 Home),MSI,8.0,512.0,0.0,13.3,1920.0,1200.0,170.2,0,Intel,Core I5,Intel,0,Windows,1139776.0
+Dell XPS 9530 2023 Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/ Win11/ 6GB Graph),Dell,32.0,1000.0,0.0,15.6,3456.0,2160.0,261.2,1,Intel,Core I7,Nvidia,1,Windows,3653451.0
+MSI Modern 14 C12M-671IN Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home),MSI,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Intel,0,Windows,745188.0
+Lenovo Legion Slim 7i 2023 Gaming Laptop (13th Gen Core i5/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),Lenovo,16.0,1000.0,0.0,16.0,3200.0,2000.0,235.8,0,Intel,Core I5,Nvidia,1,Windows,2302409.0
+Lenovo Legion Pro 7i 2023 Gaming Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11 Home/ 12GB Graph),Lenovo,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,4182638.0
+Lenovo Thinkpad E14 G4 21E3006UIG Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,No OS,941020.0
+Lenovo Thinkpad E14 G4 21E3S02M00 Laptop (12th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Pro),Lenovo,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Intel,0,Windows,1812184.0
+Lenovo Legion Pro 5 82WM00B5IN 2023 Gaming Laptop (AMD Ryzen 7 7745HX/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),Lenovo,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,AMD,Ryzen 7,Nvidia,1,Windows,2078020.0
+Lenovo V15 G3 IAP 82TTA00UIH Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,No OS,474968.0
+LG Gram 17 2023 17Z90R-G.CH77A2 Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 4GB Graphic),LG,16.0,1000.0,0.0,17.0,1600.0,2560.0,177.6,0,Intel,Core I7,Other,0,Windows,2148169.0
+LG Gram 14 2023 14Z90R Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11),LG,8.0,512.0,0.0,14.0,1200.0,1920.0,161.7,1,Intel,Core I5,Intel,0,Windows,1856027.0
+LG UltraPC 16 16U70R-G.AH76A2 Laptop (AMD Ryzen7-7730U/ 16GB/ 512GB SSD/ Win11),LG,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,1,AMD,Ryzen 7,AMD,0,Windows,1312357.0
+Dell Inspiron 3525 D560927WIN9S Laptop (AMD Ryzen 5-5500U/ 8GB/ 512GB SSD/ Win11),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,0,Windows,569946.0
+AXL Vayu Book LAP02 Laptop (Celeron N4020/ 4GB/ 256GB SSD / Win11 Home),Axl,4.0,256.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Celeron,Intel,0,Windows,233684.0
+AXL Vayu Book LAP01 Laptop (Celeron N4020/ 4GB/ 128GB SSD / Win11 Home),Axl,4.0,128.0,0.0,14.1,1920.0,1080.0,156.2,0,Intel,Celeron,Intel,0,Windows,189841.0
+MSI Modern 14 C12M-444IN Laptop (12th Gen Core i3/ 16GB/ 512GB SSD/ Win11 Home),MSI,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,511357.0
+MSI Modern 14 C7M-218IN Laptop (Ryzen 7 7730U/ 16GB/ 512GB SSD/ Win11),MSI,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,AMD,Ryzen 7,AMD,0,Windows,774416.0
+Lenovo S14 82TW0019IH Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,664808.0
+HP Pavilion 15-EH3101AU Laptop (AMD Ryzen 7-7730U/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,859326.0
+Asus Vivobook Pro 15 M6500QF-HN741WS Laptop (Ryzen 7 5800H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,Nvidia,1,Windows,920560.0
+Asus Vivobook Pro 15 M6500QF-HN521WS Laptop (Ryzen 5 5600HS/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,730573.0
+HP Victus 16 16-d0309TX Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),HP,8.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I5,Nvidia,1,Windows,833005.0
+Lenovo V15 G4 82YU00W6IN Laptop (AMD Ryzen 3 7320U/ 8GB/ 512GB SSD/ DOS),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,No OS,401749.0
+Asus VivoBook 14 X415EA-EK326WS Notebook (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,467514.0
+Acer Aspire 7 A715-76G UN.QMESI.004 Gaming Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,791939.0
+Dell Alienware x14 R2 Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win 11/ 6GB Graph),Dell,16.0,1000.0,0.0,14.0,2560.0,1600.0,215.6,0,Intel,Core I7,Nvidia,1,Windows,2922731.0
+Asus VivoBook 15 X515EA-EJ328WS Laptop (11th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,512717.0
+Dell Vostro 5630 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,16.0,1920.0,1080.0,137.7,0,Intel,Core I7,Other,0,Windows,1396989.0
+Lenovo V15 G3 IAP Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,496743.0
+Lenovo Thinkpad E14 20TA00J2IG Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Pro),Lenovo,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,949935.0
+Lenovo V14 G3 IAP Laptop (12th Gen Core i3/ 8GB/ 512GB SSD/ Win11),Lenovo,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,474821.0
+Lenovo V15 G3 Laptop (12th Gen Core i5/ 8GB/ 512GB SSD/Win11),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,670800.0
+Lenovo V15 G3 82C7007SGE Laptop (AMD Ryzen 3 7320U/ 8GB/ 512GB SSD/ Win11 Home),Lenovo,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 3,AMD,0,Windows,396488.0
+Lenovo IdeaPad Slim 3 82H803B6IN Laptop (11th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Intel,0,Windows,831559.0
+Dell Inspiron 5630 2023 Laptop (13th Gen Core i5 1335U/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I5,Intel,0,Windows,1169005.0
+HP 15s-ey1509AU Laptop (AMD Athlon Silver 3050U/ 8GB/ 512GB SSD/ Win11),HP,8.0,512.0,0.0,15.6,1366.0,768.0,100.5,0,AMD,Athlon,AMD,0,Windows,401749.0
+Dell 2023 G16-7630 Gaming Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/ Win11/ 8GB Graph),Dell,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,2433149.0
+Dell G16-7630 2023 Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),Dell,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,2045868.0
+Dell Inspiron 3530 Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,847488.0
+HP Victus 16-d0302TX Gaming Laptop (11th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,16.1,1920.0,1080.0,136.8,0,Intel,Core I5,Nvidia,1,Windows,818391.0
+MSI Stealth 17 Studio A13VG-024IN Gaming Laptop (13th Gen Core i7/ 32GB/ 2TB SSD/ Win11 Home/ 8GB Graph),MSI,32.0,2000.0,0.0,17.3,2560.0,1440.0,169.8,0,Intel,Core I7,Nvidia,1,Windows,3083489.0
+Dell Inspiron 7430 IC7430FD64T001ORS1 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I7,Intel,0,Windows,1460708.0
+HP Omen 17-cm2003TX Gaming Laptop (13th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),HP,16.0,1000.0,0.0,17.3,2560.0,1440.0,169.8,0,Intel,Core I7,Nvidia,1,Windows,2294313.0
+Dell Inspiron 7430 IC7430VVR8C001ORS1 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,14.0,1920.0,1200.0,161.7,1,Intel,Core I5,Intel,0,Windows,1176312.0
+HP 14s-dr3003TU 832T7PA Laptop (Pentium Silver N6000/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,Intel,Pentium,Intel,0,Windows,394442.0
+Apple MacBook Air 15 2023 Laptop (Apple M2/ 8GB/ 512GB SSD/ MacOS),Apple,8.0,512.0,0.0,15.3,2880.0,1864.0,224.2,0,Apple,Apple M2,Other,0,macOS,1923107.0
+Dell Inspiron 15 3530 Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,599044.0
+Lenovo Legion 5 Pro 2023 Gaming Laptop (13th Gen Core i7/ 32GB/ 1TB SSD/ Win11/ 16GB Graph),Lenovo,32.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I7,Nvidia,1,Windows,2528143.0
+Infinix INBook X2 Slim Series XL23 Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win 11 Home),Infinix,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,511357.0
+Asus Eeebook 15 E510MA-EJ021WS Laptop (Intel Celeron N4020/ 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Celeron,Intel,0,Windows,409057.0
+Dell Inspiron 3520 D560872WIN9S Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,759948.0
+Dell Inspiron 5430 IN54304D6P9M01ORS1 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Intel,0,Windows,1300534.0
+Dell Inspiron 5430 IN54308TR2G001ORS1 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Dell,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,992171.0
+Asus Vivobook 15 X515EA-EJ542WS Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,657633.0
+Dell Inspiron 3530 IN3530NM1NN001ORS1 Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,923922.0
+Acer One 14 Z8-415 Laptop (11th Gen Core i3 / 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,509750.0
+MSI Creator Z17 HX Studio A13V Laptop,MSI,32.0,1000.0,0.0,17.0,2560.0,1600.0,177.6,0,Intel,Core I9,Nvidia,1,Windows,3624353.0
+Dell Inspiron 7630 IC7630GHHRH001ORS1 2 in 1 Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),Dell,8.0,512.0,0.0,16.0,1920.0,1200.0,141.5,1,Intel,Core I5,Intel,0,Windows,1380913.0
+HP Victus 15-fb0131AX Gaming Laptop (AMD Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,1,Windows,859326.0
+Asus Vivobook 16 2023 M1605YA-MB521WS Laptop (Ryzen 5 7530U / 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,AMD,Ryzen 5,AMD,0,Windows,701344.0
+HP Victus 15-fb0133AX Gaming Laptop (AMD Ryzen 5 5600H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,AMD,1,Windows,916132.0
+MSI Stealth 16 Mercedes AMG Motorsport A13V Gaming Laptop (13th Gen Core i9/ 32GB/ 1TB SSD/ Win11 Home/ 8GB Graph),MSI,32.0,1000.0,0.0,16.0,3840.0,2400.0,283.0,0,Intel,Core I9,Nvidia,1,Windows,4281869.0
+HP Victus 15-fa0555TX Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,993632.0
+MSI Katana 15 B12UDXK-1017IN Gaming Laptop (12th Gen Core i7/ 8GB/ 512GB SSD/ Win11 Home/ 6GB Graph),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1212848.0
+HP 15s-fq3071TU Laptop (Intel Celeron N4500/ 8GB/ 512GB SSD/ Win11 Home),HP,8.0,512.0,0.0,15.0,1366.0,768.0,104.5,0,Intel,Celeron,Intel,0,Windows,401749.0
+HP Victus 15-fb0136AX Gaming Laptop (AMD Ryzen 5 5600H/ 16GB/ 512GB SSD/ Win11/ 4GB Graph),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,872479.0
+Asus Vivobook 15 M1502QA-EJ742WS Laptop (Ryzen 7 5800H/ 16GB/ 512GB SSD/ Win11),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,0,Windows,730573.0
+Acer One 14 Business Z2-493 Laptop (Ryzen 3 3250U/ 8GB/ 512GB SSD/ Win11),Acer,8.0,512.0,0.0,14.0,1366.0,768.0,111.9,0,AMD,Ryzen 3,AMD,0,Windows,379886.0
+HP Victus 15-fb0135AX Gaming Laptop (AMD Ryzen 5 5600H/ 8GB/ 512GB SSD/ Win11/ 4GB Graph),HP,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 5,Nvidia,1,Windows,876717.0
+Asus Zenbook 14X OLED 2023 UM5401QA-KM751WS Laptop (Ryzen 7 5800HS / 16GB/ 1TB SSD/ Win11 Home),Asus,16.0,1000.0,0.0,14.0,2880.0,1800.0,242.6,0,AMD,Ryzen 7,AMD,0,Windows,1037475.0
+Asus VivoBook 14 X415EA-EK344WS Notebook (11th Gen Core i3/ 16GB/ 512GB SSD/ Win11 Home),Asus,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,525972.0
+Acer Swift Edge 16 2023 Laptop (AMD Ryzen 7040 Series/ 16GB/ 1TB SSD/ Win11 Home),Acer,16.0,1000.0,0.0,16.0,3840.0,2400.0,283.0,0,AMD,Ryzen 7,AMD,0,Windows,1569571.0
+Dell G15-5530 Gaming 2023 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ RTX 4060 8GB Graph),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1607436.0
+Acer Aspire 5 A515-58P NX.KHJSI.001 Gaming Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,562508.0
+HP Pavilion 15-eg3027TU Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),HP,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,1015554.0
+Dell G16-7630 Gaming Laptop (13th Gen Core i9/ 16GB/ 1TB SSD/ Win11/ 8GB Graph),Dell,16.0,1000.0,0.0,16.0,2560.0,1600.0,188.7,0,Intel,Core I9,Nvidia,1,Windows,2608522.0
+Dell G15-5530 2023 Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ RTX 4050 6GB Graph),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1563593.0
+Dell G15-5530 GN5530VMMD9002ORB1 Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1548979.0
+Dell G15-5530 GN553064GRM002ORB1 Gaming Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11/ 6GB Graph),Dell,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1081318.0
+Dell G15-5530 GN5530D83M6002ORB1 Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11/ 6GB Graph),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Nvidia,1,Windows,1154390.0
+Dell G15-5530 Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11/ RTX 4050 6GB Graph),Dell,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1792279.0
+Xiaomi Redmi Book 14 2023 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win 11),Xiaomi,16.0,512.0,0.0,14.0,2880.0,1800.0,242.6,0,Intel,Core I5,Intel,0,Windows,642887.0
+Acer Aspire 5 A515-58M NX.KHGSI.002 Gaming Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Acer,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,789031.0
+Asus Vivobook 15X 2023 K3504VAB-NJ321WS Laptop (13th Gen Core i3/ 8GB/ 512GB SSD/ Win11 Home),Asus,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I3,Intel,0,Windows,577122.0
+Acer Aspire Vero AV14-52P NX.KJSSI.002 Laptop (13th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Acer,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I5,Intel,0,Windows,876717.0
+Acer Aspire Vero AV14-52P NX.KJTSI.002 Laptop (13th Gen Core i3/ 16GB/ 512GB SSD/ Win11 Home),Acer,16.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I3,Intel,0,Windows,730573.0
+Acer Aspire 5 A515-58M NX.KHFSI.001 Gaming Laptop (13th Gen Core i5/ 8GB/ 512GB SSD/ Win11 Home),Acer,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,815483.0
+Asus TUF Gaming F15 2023 FX507VU-LP083WS Gaming Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11 Home/ 6GB Graph),Asus,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I7,Nvidia,1,Windows,1607436.0
+Asus TUF Gaming A15 2023 FA577XU-LP041WS Gaming Laptop (AMD Ryzen 9 7940HS/ 16GB/ 1TB SSD/ Win11 Home/ 6GB Graph),Asus,16.0,1000.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 9,Nvidia,1,Windows,2016639.0
+Huawei MateBook E 2023 Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11),Huawei,16.0,512.0,0.0,12.6,1600.0,2560.0,239.6,1,Intel,Core I5,Intel,0,Windows,1300666.0
+Asus Vivobook 16X 2023 K3605ZF-MB541WS Laptop (12th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Asus,16.0,512.0,0.0,16.0,1920.0,1200.0,141.5,0,Intel,Core I5,Nvidia,1,Windows,949789.0
+Asus TUF Gaming A15 2023 FA577XV-HQ036WS Gaming Laptop (AMD Ryzen 9 7940HS/ 16GB/ 1TB SSD/ Win11 Home/ 8GB Graph),Asus,16.0,1000.0,0.0,15.6,2560.0,1440.0,188.3,0,AMD,Ryzen 9,Nvidia,1,Windows,2265084.0
+Acer Aspire 5 A514-56GM Gaming Laptop (13th Gen Core i7/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),Acer,8.0,512.0,0.0,14.0,1920.0,1080.0,157.4,0,Intel,Core I7,Nvidia,1,Windows,1022861.0
+Lenovo IdeaPad Slim 5 82FG01B3IN Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home),Lenovo,16.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,Intel,Core I5,Intel,0,Windows,802330.0
+MSI Bravo 15 B5ED-034IN Gaming Laptop (AMD Ryzen 7 5800H/ 8GB/ 512GB SSD/ Win11 Home/ 4GB Graph),MSI,8.0,512.0,0.0,15.6,1920.0,1080.0,141.2,0,AMD,Ryzen 7,AMD,1,Windows,876717.0

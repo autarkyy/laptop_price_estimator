@@ -1,0 +1,12 @@
+{
+  "KNN": {
+    "regressor__knn__n_neighbors": 3,
+    "regressor__knn__p": 1,
+    "regressor__knn__weights": "distance"
+  },
+  "SVR": {
+    "regressor__svr__C": 3,
+    "regressor__svr__epsilon": 0.01,
+    "regressor__svr__gamma": 0.001
+  }
+}

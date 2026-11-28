@@ -1,0 +1,61 @@
+ role                model  log_target        MAE       RMSE    R2 tuned
+role6    Linear Regression        True 220015.555 393215.900 0.872   NaN
+role6      Ridge (alpha=1)        True 216435.100 399402.255 0.868   NaN
+role8                  SVR        True 199036.313 400931.089 0.867  True
+role6     Ridge (alpha=10)        True 212339.853 410075.074 0.861   NaN
+role6   Lasso (alpha=0.01)        True 213542.131 416180.670 0.857   NaN
+role7 HistGradientBoosting       False 239746.461 436509.050 0.843   NaN
+role6      Ridge (alpha=1)       False 270923.275 459798.409 0.825   NaN
+role6    Lasso (alpha=0.1)       False 273762.035 462197.509 0.824   NaN
+role6   Lasso (alpha=0.01)       False 273762.649 462198.101 0.824   NaN
+role6    Linear Regression       False 273762.717 462198.167 0.824   NaN
+role7 HistGradientBoosting        True 228696.615 463888.728 0.822   NaN
+role6     Ridge (alpha=10)       False 268139.864 466346.122 0.820   NaN
+role7    Gradient Boosting        True 223780.894 478983.794 0.811   NaN
+role7    Gradient Boosting       False 237459.797 499777.184 0.794   NaN
+role7        Random Forest       False 253469.462 526619.331 0.771   NaN
+role8                  KNN        True 252264.833 529724.734 0.768 False
+role7        Random Forest        True 258699.175 544708.917 0.755   NaN
+role8                  SVR        True 247155.597 564481.525 0.737 False
+role8                  KNN        True 262223.810 587485.104 0.715  True
+role6    Lasso (alpha=0.1)        True 338629.085 601592.199 0.701   NaN
+
+Re-scored saved models:
+              file                            model        MAE       RMSE    R2
+role6_best.joblib     Linear Regression (log=True) 220015.555 393215.900 0.872
+role8_best.joblib                      SVR (tuned) 199036.313 400931.089 0.867
+role7_best.joblib HistGradientBoosting (log=False) 239746.461 436509.050 0.843
+
+Final model: Linear Regression (log=True)
+
+Median absolute % error: 13.1%
+Share of predictions within 10%: 36%
+Share of predictions within 20%: 69%
+
+Error by price band:
+ price_band
+Cheapest 25%    14.4
+Lower mid       12.7
+Upper mid       12.4
+Priciest 25%    14.3
+Name: abs_pct_error, dtype: float64
+
+10 worst predictions:
+                                                                                                          laptop     actual   predicted       error  abs_pct_error    price_band  ram_gb  ssd_gb  hdd_gb  screen_inches  res_width  res_height    ppi  touchscreen  dedicated_gpu  total_storage_gb  has_ssd  megapixels  brand_Apple  brand_Asus  brand_Dell  brand_HP  brand_Infinix  brand_Lenovo  brand_MSI  brand_Other  brand_Samsung  cpu_brand_Apple  cpu_brand_Intel  cpu_brand_Other  cpu_family_Celeron  cpu_family_Core I3  cpu_family_Core I5  cpu_family_Core I7  cpu_family_Core I9  cpu_family_Core Ultra 5  cpu_family_Core Ultra 7  cpu_family_Other  cpu_family_Ryzen 3  cpu_family_Ryzen 5  cpu_family_Ryzen 7  gpu_brand_Intel  gpu_brand_Nvidia  gpu_brand_Other  os_No OS  os_Other  os_Windows  os_macOS
+115                           HP 14s-dr3003TU 832T7PA Laptop (Pentium Silver N6000/ 8GB/ 512GB SSD/ Win11 Home)   394442.0   804829.09  -410387.09          104.0  Cheapest 25%     8.0   512.0     0.0           14.0     1366.0       768.0  111.9            0              0             512.0        1        1.05            0           0           0         1              0             0          0            0              0                0                1                0                   0                   0                   0                   0                   0                        0                        0                 1                   0                   0                   0                1                 0                0         0         0           1         0
+154                              Chuwi Gemibook X Pro Laptop (Intel Celeron N100/ 8 GB/ 256 GB SSD/ Win11 Home)   306756.0   603312.99  -296556.99           96.7  Cheapest 25%     8.0   256.0     0.0           14.1     1920.0      1080.0  156.2            0              0             256.0        1        2.07            0           0           0         0              0             0          0            1              0                0                1                0                   0                   0                   0                   0                   0                        0                        0                 1                   0                   0                   0                1                 0                0         0         0           1         0
+4                        Asus Chromebook CX3402CBA-PQ0173 Laptop (12th Gen Core i3/ 8GB/ 128GB EMMC/ Chrome OS)   511357.0   157096.02   354260.98           69.3  Cheapest 25%     8.0     0.0   128.0           14.0     1920.0      1080.0  157.4            0              0             128.0        0        2.07            0           1           0         0              0             0          0            0              0                0                1                0                   0                   1                   0                   0                   0                        0                        0                 0                   0                   0                   0                1                 0                0         0         0           0         0
+143                                   HP 255 G9 724N9EA Laptop (AMD Athlon Silver 3050U/ 4GB/ 256GB SSD/ Win11)   311140.0   523498.74  -212358.74           68.3  Cheapest 25%     4.0   256.0     0.0           15.6     1366.0       768.0  100.5            0              0             256.0        1        1.05            0           0           0         1              0             0          0            0              0                0                0                0                   0                   0                   0                   0                   0                        0                        0                 1                   0                   0                   0                0                 0                0         0         0           1         0
+70                                      Dell Latitude 3540 Laptop (13th Gen Core i5/ 8GB/ 256GB SSD/ Win11 Pro)  1421980.0   579087.69   842892.31           59.3     Upper mid     8.0   256.0     0.0           15.6     1366.0       720.0   99.0            0              0             256.0        1        0.98            0           0           1         0              0             0          0            0              0                0                1                0                   0                   0                   1                   0                   0                        0                        0                 0                   0                   0                   0                1                 0                0         0         0           1         0
+175          MSI Thin GF63 11SC-1493IN Gaming Laptop (11th Gen Core i5/ 16GB/ 512GB SSD/ Win11 Home/ 4GB Graph)   672116.0  1032450.64  -360334.64           53.6  Cheapest 25%    16.0   512.0     0.0           15.6     1920.0      1080.0  141.2            0              1             512.0        1        2.07            0           0           0         0              0             0          1            0              0                0                1                0                   0                   0                   1                   0                   0                        0                        0                 0                   0                   0                   0                0                 1                0         0         0           1         0
+31                                           Chuwi CoreBook X Laptop (10th Gen Core i5/ 16GB/ 512GB SSD/ Win11)   511357.0   772964.38  -261607.38           51.2  Cheapest 25%    16.0   512.0     0.0           14.0     2160.0      1440.0  185.4            0              0             512.0        1        3.11            0           0           0         0              0             0          0            1              0                0                1                0                   0                   0                   1                   0                   0                        0                        0                 0                   0                   0                   0                1                 0                0         0         0           1         0
+150                                           HP Dragonfly G4 Laptop (13th Gen Core i7/ 16GB/ 512GB SSD/ Win11)  3386826.0  1753566.43  1633259.57           48.2  Priciest 25%    16.0   512.0     0.0           13.5     1920.0      1280.0  170.9            1              0             512.0        1        2.46            0           0           0         1              0             0          0            0              0                0                1                0                   0                   0                   0                   1                   0                        0                        0                 0                   0                   0                   0                1                 0                0         0         0           1         0
+159               Dell G15-5521 SE D560738WIN9B Laptop (12th Gen Core i7/ 16GB/ 1TB SSD/ Win11 Home/ 6GB Graph)  1459831.0  2150191.50  -690360.50           47.3  Priciest 25%    16.0  1000.0     0.0           15.6     2560.0      1440.0  188.3            0              1            1000.0        1        3.69            0           0           1         0              0             0          0            0              0                0                1                0                   0                   0                   0                   1                   0                        0                        0                 0                   0                   0                   0                0                 1                0         0         0           1         0
+122  Lenovo Ideapad Slim 3 Chromebook 14IAN8 83BN001PHA Laptop (Intel Pentium N100/ 4GB/ 128GB eMMC/ Chrome OS)   411980.0   223264.86   188715.14           45.8  Cheapest 25%     4.0     0.0   128.0           14.0     1366.0       768.0  111.9            0              0             128.0        0        1.05            0           0           0         0              0             1          0            0              0                0                1                0                   0                   0                   0                   0                   0                        0                        0                 1                   0                   0                   0                1                 0                0         0         0           0         0
+
+TODO for the report:
+1. Which model won and by how much over the baseline (role 6)?
+2. Did the log transform help? Did tuning help?
+3. Where does the model struggle (price band, brand, spec)?
+4. Any sign of overfitting (compare train vs test, or CV vs test)?
+
